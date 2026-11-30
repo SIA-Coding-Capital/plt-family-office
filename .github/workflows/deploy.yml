@@ -24,6 +24,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.urls }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,6 +43,9 @@ jobs:
           PUBLICATION_FIRST_BATCH: ${{ vars.PUBLICATION_FIRST_BATCH || '10' }}
       - name: Domaine personnalisé
         run: echo "${{ vars.CUSTOM_DOMAIN || 'www.plt-family-office.com' }}" > dist/CNAME
+      - name: Pages nouvelles pour IndexNow
+        id: indexnow
+        run: echo "urls=$(node scripts/indexnow-diff.mjs https://${{ vars.CUSTOM_DOMAIN || 'www.plt-family-office.com' }})" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -54,3 +59,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Prévenir Bing (IndexNow)
+        if: needs.build.outputs.indexnow != '' && needs.build.outputs.indexnow != '[]'
+        continue-on-error: true
+        env:
+          HOST: ${{ vars.CUSTOM_DOMAIN || 'www.plt-family-office.com' }}
+          URLS: ${{ needs.build.outputs.indexnow }}
+          # Clé publique, servie à https://<domaine>/<clé>.txt (public/).
+          KEY: 8392a1b012201652389c8b3dc0426870
+        run: |
+          sleep 60
+          jq -n --arg host "$HOST" --arg key "$KEY" --argjson urls "$URLS" \
+            '{host: $host, key: $key, keyLocation: "https://\($host)/\($key).txt", urlList: $urls}' > body.json
+          cat body.json
+          curl -sS -o /dev/null -w 'IndexNow : HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' \
+            --data @body.json https://api.indexnow.org/indexnow
