@@ -11,6 +11,7 @@ const journal = defineCollection({
     mots_cles_secondaires: z.array(z.string()).default([]),
     auteur: z.string(),
     ordre_publication: z.number(),
+    date_publication: z.coerce.date().optional(),
     date_mise_a_jour: z.coerce.date(),
     resume_geo: z.string(),
     liens_internes: z.array(z.string()).default([]),

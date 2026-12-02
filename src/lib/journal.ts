@@ -10,7 +10,9 @@ export async function articlesPublies(): Promise<Article[]> {
   return tous.sort((a, b) => b.data.ordre_publication - a.data.ordre_publication);
 }
 
-export const publieLe = (a: Article) => datePublication(a.data.ordre_publication);
+// Un article ajouté après le calendrier peut fixer sa propre date de sortie (date_publication).
+export const publieLe = (a: Article) =>
+  a.data.date_publication?.toISOString().slice(0, 10) ?? datePublication(a.data.ordre_publication);
 
 // La date de mise à jour affichée n'est jamais antérieure à la date de sortie.
 export const misAJourLe = (a: Article) => {
