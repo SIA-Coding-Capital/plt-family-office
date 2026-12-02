@@ -73,6 +73,7 @@ Retrouvez-le aussi sur [LinkedIn](https://www.linkedin.com/in/remi-de-truchis-de
 ### Allocation et investissement
 
 - [Small caps : pourquoi les petites valeurs méritent une place](/journal/small-caps-investissement)
+- [Warren Buffett : ce que sa méthode apprend encore aux investisseurs de 30 ans](/journal/warren-buffett-lecons-value-investing)
 
 ### Choisir son accompagnement
 
