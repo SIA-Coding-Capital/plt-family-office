@@ -1,0 +1,107 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/journal.css';
+import '../styles/simulateur.css';
+import { SITE, lien } from '../lib/site';
+
+const titre = "Votre patrimoine dépend-il trop de la France ? Simulateur gratuit | PLT Family Office";
+const description = "Simulateur gratuit et sans inscription : mesurez la part de votre patrimoine liée à l'économie française et celle détenue dans un cadre juridique français.";
+const url = new URL(lien('/simulateur-exposition-france'), Astro.site).href;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: "Simulateur d'exposition France du patrimoine",
+    url,
+    description,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Tous (navigateur web)',
+    inLanguage: 'fr-FR',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+    provider: { '@type': 'Organization', name: SITE.nom, url: new URL(lien('/'), Astro.site).href },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: new URL(lien('/'), Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: "Simulateur d'exposition France", item: url },
+    ],
+  },
+];
+---
+<Base titre={titre} description={description} jsonld={jsonld}>
+  <header class="page-tete">
+    <div class="wrap">
+      <p class="sur">Diagnostic patrimonial · Élections 2027</p>
+      <h1>Votre patrimoine dépend‑il trop de la France&nbsp;?</h1>
+      <p class="chapo">En quelques minutes, identifiez ce qui dépend de l'économie française et ce qui relève d'un cadre juridique français. Deux indicateurs distincts, pour mieux comprendre votre diversification. Gratuit, sans inscription, calcul sur votre appareil.</p>
+    </div>
+  </header>
+
+  <div class="wrap sim">
+    <section class="panel input-panel" aria-labelledby="sim-etape1">
+      <div class="section-head"><div><span class="number">01 / VOTRE PATRIMOINE</span><h2 id="sim-etape1">De quoi se compose-t-il&nbsp;?</h2></div><div class="actions"><button type="button" class="small" id="example">Essayer un exemple</button><button type="button" class="small" id="reset">Réinitialiser</button></div></div>
+      <p class="muted">Indiquez la valeur actuelle de vos actifs en euros, avant déduction des dettes. Ne comptez jamais deux fois un même placement. Les lignes sans montant sont ignorées.</p>
+      <div class="legend"><div><strong>Exposition économique France</strong>Part estimée liée à l'immobilier situé en France, aux revenus d'activité en France ou au risque d'émetteurs français. Pour les fonds, regardez leurs actifs sous-jacents.</div><div><strong>Cadre de détention France</strong>Part détenue via un contrat, un compte ou une structure relevant principalement du droit français. Pour l'immobilier direct, le lieu du bien. Vérifiez vos contrats&nbsp;: un IBAN ne suffit pas.</div></div>
+      <div class="table-head" aria-hidden="true"><span>Type d'actif</span><span>Valeur actuelle (€)</span><span>Économie FR</span><span>Détention FR</span><span></span></div>
+      <div id="assets"></div>
+      <div class="row-footer"><button type="button" id="add" class="small">+ Ajouter un actif</button><div><span class="smallprint">Total des actifs bruts saisis</span><div class="total" id="total">0 €</div></div></div>
+      <p class="smallprint">Les pourcentages proposés pour certaines lignes sont des hypothèses modifiables, pas des données de marché. Laissez «&nbsp;?&nbsp;» si vous ne connaissez pas la répartition. Pour une assurance-vie ou un PEA, saisissez l'enveloppe une seule fois, ou détaillez ses supports en lignes séparées.</p>
+      <div class="actions" style="margin-top:18px"><button type="button" class="primary" id="go">Voir mon diagnostic ↓</button></div>
+    </section>
+
+    <section class="panel" id="report" tabindex="-1" aria-labelledby="sim-etape2">
+      <div class="section-head"><div><span class="number">02 / VOTRE DIAGNOSTIC</span><h2 id="sim-etape2">Votre exposition à la France</h2></div><button type="button" class="small no-print" id="print" disabled>Imprimer / enregistrer en PDF</button></div>
+      <div id="empty" class="empty">Renseignez au moins un montant pour obtenir votre diagnostic. Vous pouvez aussi tester l'exemple prérempli.</div>
+      <div id="results" hidden aria-live="polite">
+        <p class="muted">Sur <strong id="reportTotal"></strong> d'actifs bruts renseignés. Les estimations se mettent à jour automatiquement.</p>
+        <div class="summary">
+          <div class="metric"><h3>Exposition économique</h3><div class="big" id="ecoPct"></div><div class="muted" id="ecoAmount"></div><div class="bar" id="ecoBar" aria-hidden="true"></div><div class="smallprint" id="ecoCover"></div></div>
+          <div class="metric"><h3>Cadre de détention français</h3><div class="big" id="legalPct"></div><div class="muted" id="legalAmount"></div><div class="bar" id="legalBar" aria-hidden="true"></div><div class="smallprint" id="legalCover"></div></div>
+        </div>
+        <div class="key"><span>France estimée</span><span>Non renseigné</span><span>Hors France estimé</span></div>
+        <div class="insight"><h3>Ce que ces résultats vous apprennent</h3><p id="interpret"></p><p class="smallprint" id="missing"></p></div>
+        <div class="contrib"><h3>Vos principales contributions à l'exposition économique</h3><p class="smallprint">Montants estimés liés à la France, hors parts inconnues. Les barres représentent leur part du patrimoine total saisi.</p><div id="contrib"></div></div>
+        <div class="contrib"><h3>Les points à vérifier</h3><div id="checks" class="method"></div></div>
+      </div>
+    </section>
+
+    <section class="sim-cta bande">
+      <div><h3>Vous souhaitez aller plus loin&nbsp;?</h3><p>Échangez avec PLT Family Office pour analyser votre situation dans son ensemble&nbsp;: allocation, fiscalité, liquidité et transmission. Accompagnement à partir de 300&nbsp;000&nbsp;€ d'actifs.</p></div>
+      <a class="btn-line blanc" href={SITE.formulaire} rel="noopener">Candidater</a>
+    </section>
+
+    <section class="method">
+      <details><summary>Comment sont calculés les résultats&nbsp;?</summary><p>Chaque indicateur est une moyenne des pourcentages renseignés, pondérée par la valeur brute de chaque actif. Si une part est inconnue, la borne basse lui attribue 0&nbsp;% et la borne haute 100&nbsp;%. Les bornes ne sont pas des probabilités ni des prévisions. Les deux axes peuvent se chevaucher&nbsp;: ils ne s'additionnent pas.</p><p>Il s'agit d'une grille de lecture simplifiée, pas d'une mesure normalisée. Pour les entreprises, l'exposition au chiffre d'affaires, aux actifs et au risque de crédit peut différer. Le cadre de détention ne résume pas toutes les juridictions applicables, notamment pour les fonds ou les chaînes de conservation. Un placement à l'étranger n'élimine pas les obligations fiscales du pays de résidence.</p><p>Ce diagnostic ne tient pas compte des dettes, des impôts, des engagements hors bilan, de la corrélation des actifs, des devises ni des délais réels de liquidation. Il ne mesure pas une probabilité de perte et ne recommande aucune opération.</p></details>
+      <p class="avertissement">Outil pédagogique et indicatif, sans conseil personnalisé. Aucune donnée saisie n'est envoyée ni enregistrée par cette page. Les montants restent dans votre navigateur jusqu'à la fermeture ou au rechargement de la page. Le lien de candidature ouvre un formulaire externe sans transmettre les montants du simulateur.</p>
+    </section>
+  </div>
+
+  <script is:inline>
+'use strict';
+const defaults=[
+ ['Résidence principale en France','Valeur actuelle du bien',100,100,'immobilier'],
+ ['Immobilier locatif en France','Biens détenus directement',100,100,'immobilier'],
+ ['SCPI / immobilier indirect','Regardez la localisation des immeubles et le cadre du véhicule',null,null,'immobilier'],
+ ['Assurance-vie / contrat de capitalisation','Fonds euros et unités de compte ; vérifiez les supports et le contrat',null,null,'financier'],
+ ['Actions, ETF, PEA, compte-titres','Exposition sous-jacente et cadre du compte',null,null,'financier'],
+ ['Obligations / fonds obligataires','Émetteurs sous-jacents et cadre du compte',null,null,'financier'],
+ ['Liquidités / comptes bancaires','Établissement débiteur et cadre du compte, pas la devise',null,null,'cash'],
+ ['Entreprise / holding / private equity','Valeur de la participation, sans recompter ses actifs',null,null,'entreprise'],
+ ['Autres actifs / actifs à l’étranger','Or, immobilier étranger, cryptoactifs, etc.',null,null,'autre']
+];
+const $=id=>document.getElementById(id), money=v=>Math.round(v).toLocaleString('fr-FR')+' €';
+let rows=[], nextId=0;
+function base(){return defaults.map(([name,hint,eco,legal,kind])=>({id:++nextId,name,hint,eco,legal,kind,value:0,custom:false}));}
+function num(v){return Math.max(0,Math.min(1e13,Number(v)||0));}
+function pct(v){return new Intl.NumberFormat('fr-FR',{maximumFractionDigits:1}).format(v)+' %';}
+function field(row,key,cls,label){const wrap=document.createElement('div');wrap.className='field '+cls;const lab=document.createElement('label');lab.htmlFor=key+row.id;lab.textContent=label;wrap.append(lab);let input=document.createElement('input');input.type='number';input.min='0';input.step=key==='value'?'1':'any';input.max=key==='value'?'10000000000000':'100';input.id=key+row.id;input.setAttribute('aria-label',row.name+' — '+label);input.placeholder=key==='value'?'0':'?';input.inputMode=key==='value'?'numeric':'decimal';input.value=key==='value'?(row.value||''):(row[key]===null?'':row[key]);input.addEventListener('input',()=>{let val=input.value;row[key]=key==='value'?num(val):val===''?null:Math.min(100,Math.max(0,Number(val)||0));renderReport();});input.addEventListener('change',()=>{input.value=row[key]===null?'':row[key]||((key==='value')?'':'0');});wrap.append(input);const suffix=document.createElement('span');suffix.className='suffix';suffix.textContent=key==='value'?'€':'%';wrap.append(suffix);return wrap;}
+function renderRows(){const root=$('assets');root.replaceChildren();rows.forEach(row=>{const el=document.createElement('div');el.className='asset';const name=document.createElement('div');name.className='asset-name';if(row.custom){const inp=document.createElement('input');inp.className='custom-name';inp.value=row.name;inp.maxLength=90;inp.setAttribute('aria-label','Nom de l’actif');inp.addEventListener('input',()=>{row.name=inp.value||'Actif personnalisé';renderReport()});name.append(inp);}else{name.textContent=row.name;const hint=document.createElement('small');hint.textContent=row.hint;name.append(hint);}el.append(name,field(row,'value','amount','Valeur actuelle'),field(row,'eco','eco','Économie France'),field(row,'legal','legal','Détention France'));const del=document.createElement('button');del.className='delete';del.textContent='×';del.setAttribute('aria-label','Supprimer '+row.name);del.addEventListener('click',()=>{rows=rows.filter(x=>x.id!==row.id);renderRows();renderReport()});el.append(del);root.append(el);});}
+function metric(key,total){let france=0,unknown=0;for(const r of rows){if(r[key]===null)unknown+=r.value;else france+=r.value*r[key]/100;}return {france,unknown,low:100*france/total,high:100*(france+unknown)/total};}
+function renderMetric(key,m,total){$(key+'Pct').textContent=m.unknown?pct(m.low)+' – '+pct(m.high):pct(m.low);$(key+'Amount').textContent=(m.unknown?money(m.france)+' à '+money(m.france+m.unknown):money(m.france))+' liés à la France';$(key+'Cover').textContent=m.unknown?money(m.unknown)+' non renseignés · '+pct(100*(total-m.unknown)/total)+' du patrimoine documenté':'100 % du patrimoine renseigné sur cet axe';let bar=$(key+'Bar');bar.replaceChildren();for(const [w,cls] of [[m.low,'known-fr'],[100*m.unknown/total,'unknown']]){const d=document.createElement('div');d.className=cls;d.style.width=w+'%';bar.append(d);}}
+function renderReport(){const total=rows.reduce((s,r)=>s+r.value,0);$('total').textContent=money(total);$('empty').hidden=!!total;$('results').hidden=!total;$('print').disabled=!total;if(!total)return;$('reportTotal').textContent=money(total);const eco=metric('eco',total),legal=metric('legal',total);renderMetric('eco',eco,total);renderMetric('legal',legal,total);let msg='';if(eco.low>=70)msg='Une grande majorité de vos actifs est liée à la France sur le plan économique, d’après les estimations renseignées.';else if(eco.high<30)msg='Moins de 30 % de vos actifs sont estimés liés économiquement à la France, même en tenant compte des parts inconnues.';else if(eco.unknown)msg='Votre exposition économique exacte reste à préciser : les actifs non renseignés élargissent la fourchette.';else msg='Votre exposition économique est estimée à '+pct(eco.low)+'. Ce chiffre ne mesure pas le risque de perte.';if(legal.low>=70)msg+=' Une grande majorité relève également d’un cadre de détention français.';else if(!legal.unknown)msg+=' Le cadre de détention français concerne '+pct(legal.low)+' de vos actifs.';msg+=' Une diversification économique internationale n’implique pas nécessairement une diversification juridique, et inversement.';$('interpret').textContent=msg;$('missing').textContent=eco.unknown||legal.unknown?'Les fourchettes ne représentent pas des probabilités. Précisez les actifs marqués « ? » pour affiner le résultat.':'Les seuils de lecture de 30 % et 70 % sont purement descriptifs ; ils ne définissent pas une allocation optimale.';const contributions=rows.filter(r=>r.value&&r.eco!==null&&r.eco>0).map(r=>({name:r.name,v:r.value*r.eco/100})).sort((a,b)=>b.v-a.v).slice(0,5);const root=$('contrib');root.replaceChildren();if(!contributions.length){root.textContent='Aucune contribution économique française chiffrée à ce stade.';root.className='smallprint';}else{root.className='';contributions.forEach(r=>{let line=document.createElement('div');line.className='contrib-row';let n=document.createElement('span');n.textContent=r.name;let tr=document.createElement('div');tr.className='track';let b=document.createElement('div');b.style.width=100*r.v/total+'%';tr.append(b);let v=document.createElement('span');v.className='money';v.textContent=money(r.v);line.append(n,tr,v);root.append(line);});}const items=[];if(rows.some(r=>r.value&&r.kind==='immobilier'))items.push('Immobilier : localisation, endettement, fiscalité et délai de vente.');if(rows.some(r=>r.value&&r.kind==='financier'))items.push('Placements financiers : répartition réelle des actifs sous-jacents, entité contractante et conditions de retrait.');if(rows.some(r=>r.value&&r.kind==='cash'))items.push('Liquidités : établissement débiteur, devise, protections applicables et disponibilité.');if(rows.some(r=>r.value&&r.kind==='entreprise'))items.push('Entreprise : pays des revenus, concentration opérationnelle et possibilité de céder les titres.');items.push('Fiscalité : vérifiez votre résidence fiscale et les règles applicables, même aux actifs étrangers.');const ul=document.createElement('ul');for(const s of items){let li=document.createElement('li');li.textContent=s;ul.append(li);}$('checks').replaceChildren(ul);}
+$('example').onclick=()=>{rows=base();const data=[[400000,100,100],[200000,100,100],[50000,70,100],[150000,35,100],[150000,5,100],[0,null,null],[50000,100,100],[0,null,null],[0,null,null]];rows.forEach((r,i)=>{[r.value,r.eco,r.legal]=data[i]});renderRows();renderReport();};$('reset').onclick=()=>{rows=base();renderRows();renderReport();};$('add').onclick=()=>{rows.push({id:++nextId,name:'Actif personnalisé',hint:'',eco:null,legal:null,kind:'autre',value:0,custom:true});renderRows();renderReport();$('assets').lastElementChild.querySelector('input').focus();};$('go').onclick=()=>{$('report').scrollIntoView({behavior:'smooth',block:'start'});$('report').focus({preventScroll:true});};$('print').onclick=()=>window.print();rows=base();renderRows();renderReport();
+  </script>
+</Base>

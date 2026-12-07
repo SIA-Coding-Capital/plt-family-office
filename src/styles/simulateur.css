@@ -1,0 +1,88 @@
+/* ——— Simulateur d'exposition France ——— */
+.sim{--papier:#F6F1EB;--filet-sim:#E8DED4;padding-bottom:72px;font-size:15px;line-height:1.55}
+.sim h2{font-size:clamp(28px,3vw,36px);font-weight:600;line-height:1.15}
+.sim h3{font-family:var(--sans);font-size:15px;font-weight:700}
+.sim p{margin-top:8px}
+.sim .muted{color:var(--gris)}
+.sim .panel{border:1px solid var(--filet-sim);background:#fff;padding:32px;margin-bottom:20px}
+.sim .section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.sim .number{display:block;color:var(--cuivre-fonce);font-size:11.5px;letter-spacing:.2em;font-weight:700;margin-bottom:6px}
+.sim button{font:inherit;font-size:14px;font-weight:700;border:1px solid var(--cuivre-clair);background:#fff;color:var(--encre);padding:10px 16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px;transition:border-color .3s,background-color .3s,color .3s}
+.sim button:hover{border-color:var(--cuivre)}
+.sim button:disabled{opacity:.45;cursor:default}
+.sim .primary{background:var(--cuivre);color:#fff;border-color:var(--cuivre);font-family:var(--display);font-size:16px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:11px 24px}
+.sim .primary:hover{background:var(--cuivre-fonce);border-color:var(--cuivre-fonce)}
+.sim .small{font-size:13px;padding:7px 12px}
+.sim .legend{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0;background:var(--papier);padding:16px 18px;font-size:13.5px}
+.sim .legend strong{display:block;margin-bottom:3px;font-family:var(--display);font-size:18px}
+.sim .table-head,.sim .asset{display:grid;grid-template-columns:minmax(190px,1.7fr) minmax(110px,1fr) minmax(105px,.8fr) minmax(105px,.8fr) 32px;gap:10px;align-items:center}
+.sim .table-head{font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--gris);padding:0 0 8px}
+.sim .asset{padding:12px 0;border-top:1px solid var(--filet-sim)}
+.sim .asset-name{font-weight:700;line-height:1.3}
+.sim .asset-name small{display:block;font-weight:400;color:var(--gris);font-size:12px;margin-top:3px}
+.sim .field{position:relative}
+.sim .field label{display:none}
+.sim .field input{width:100%;min-width:0;font:inherit;font-variant-numeric:tabular-nums;border:1px solid #DCCFC4;padding:10px 9px;background:#fff;color:var(--encre);height:44px;border-radius:0}
+.sim .field input:focus{border-color:var(--cuivre);outline:none;box-shadow:0 0 0 1px var(--cuivre)}
+.sim .field input[type=number]{appearance:textfield;-moz-appearance:textfield;padding-right:25px}
+.sim .field input::-webkit-inner-spin-button,.sim .field input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.sim .suffix{position:absolute;right:10px;top:11px;color:var(--gris);pointer-events:none}
+.sim .delete{padding:6px;font-size:20px;border:0;color:var(--gris);background:transparent}
+.sim .delete:hover{color:var(--cuivre-fonce)}
+.sim .custom-name{width:100%;border:1px solid #DCCFC4;font:inherit;padding:9px}
+.sim .row-footer{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;padding-top:17px;border-top:1px solid var(--filet-sim)}
+.sim .total{font-family:var(--display);font-size:28px;font-weight:600;font-variant-numeric:lining-nums tabular-nums;text-align:right}
+.sim .smallprint{font-size:12.5px;color:var(--gris)}
+.sim .actions{display:flex;gap:9px;flex-wrap:wrap}
+.sim .summary{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.sim .metric{border:1px solid var(--filet-sim);padding:22px}
+.sim .metric .big{font-family:var(--display);font-size:clamp(34px,4.4vw,50px);font-weight:600;line-height:1.05;margin:10px 0 5px;font-variant-numeric:lining-nums tabular-nums;color:var(--cuivre-fonce)}
+.sim .bar{display:flex;height:8px;overflow:hidden;background:#EEE7E0;margin:16px 0 9px}
+.sim .known-fr{background:var(--degrade)}
+.sim .unknown{background:repeating-linear-gradient(135deg,#D8B69E,#D8B69E 4px,#F1E6DC 4px,#F1E6DC 8px)}
+.sim .key{display:flex;gap:14px;flex-wrap:wrap;font-size:11.5px;color:var(--gris);margin-top:12px}
+.sim .key span:before{content:'';width:9px;height:9px;background:#EEE7E0;display:inline-block;margin-right:5px}
+.sim .key span:first-child:before{background:var(--brun-cuivre)}
+.sim .key span:nth-child(2):before{background:var(--cuivre-clair)}
+.sim .insight{margin-top:18px;background:var(--papier);border-left:2px solid var(--cuivre);padding:18px 20px}
+.sim .contrib{margin-top:26px}
+.sim .contrib-row{display:grid;grid-template-columns:minmax(125px,1.4fr) 1fr 110px;gap:10px;align-items:center;font-size:13.5px;margin-top:10px}
+.sim .track{height:6px;background:#EEE7E0;overflow:hidden}
+.sim .track div{height:100%;background:var(--cuivre)}
+.sim .money{text-align:right;font-variant-numeric:tabular-nums}
+.sim .method{font-size:13.5px;color:var(--gris)}
+.sim .method ul{padding-left:18px;margin:8px 0 0}
+.sim .method li{margin-top:4px}
+.sim details{padding:12px 0;border-top:1px solid var(--filet-sim)}
+.sim summary{cursor:pointer;font-family:var(--display);font-size:20px;font-weight:600;color:var(--encre)}
+.sim .empty{margin-top:16px;padding:22px;background:var(--papier);color:var(--gris)}
+.sim [hidden]{display:none!important}
+.sim .avertissement{margin-top:18px;font-size:12.5px;color:var(--gris)}
+.sim-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:30px 32px;margin:24px 0;color:#fff}
+.sim-cta h3{font-family:var(--display);font-size:28px;font-weight:600}
+.sim-cta p{color:#EADFD6;font-size:14px;font-weight:300;max-width:38em}
+.sim-cta .btn-line{flex-shrink:0}
+@media(max-width:710px){
+  .sim .panel{padding:18px}
+  .sim .table-head{display:none}
+  .sim .asset{grid-template-columns:1fr 1fr 30px;gap:8px;padding:16px 0}
+  .sim .asset-name{grid-column:1/3}
+  .sim .asset .amount{grid-column:1/3;grid-row:2}
+  .sim .asset .eco{grid-column:1;grid-row:3}
+  .sim .asset .legal{grid-column:2;grid-row:3}
+  .sim .asset .delete{grid-column:3;grid-row:1}
+  .sim .field label{display:block;font-size:11px;color:var(--gris);margin-bottom:3px}
+  .sim .suffix{top:31px}
+  .sim .legend,.sim .summary{grid-template-columns:1fr}
+  .sim-cta{flex-direction:column;align-items:flex-start;padding:24px}
+  .sim .contrib-row{grid-template-columns:1.2fr .7fr 90px}
+  .sim .metric{padding:16px}
+}
+@media print{
+  .nav,footer,.final,.sim .input-panel,.sim .no-print,.sim-cta{display:none!important}
+  body{background:#fff}
+  .page-tete{padding-block:0 16px}
+  .sim .panel{border:0;padding:0}
+  .sim .metric,.sim .insight,.sim .contrib{break-inside:avoid}
+  .sim .bar,.sim .known-fr,.sim .unknown,.sim .track div{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
