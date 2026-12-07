@@ -7,12 +7,14 @@ export type Article = CollectionEntry<'journal'>;
 // Articles sortis, du plus récent au plus ancien.
 export async function articlesPublies(): Promise<Article[]> {
   const tous = await getCollection('journal', (a) => estPublie(a.data.ordre_publication));
-  return tous.sort((a, b) => b.data.ordre_publication - a.data.ordre_publication);
+  return tous.sort(
+    (a, b) => publieLe(b).localeCompare(publieLe(a)) || b.data.ordre_publication - a.data.ordre_publication,
+  );
 }
 
-// Un article ajouté après le calendrier peut fixer sa propre date de sortie (date_publication).
-export const publieLe = (a: Article) =>
-  a.data.date_publication?.toISOString().slice(0, 10) ?? datePublication(a.data.ordre_publication);
+// Date de sortie : date_publication si l'article en fixe une, sinon le calendrier (voir publication.mjs).
+export const publieLe = (a: Article): string =>
+  a.data.date_publication?.toISOString().slice(0, 10) ?? datePublication(a.data.ordre_publication) ?? '9999-12-31';
 
 // La date de mise à jour affichée n'est jamais antérieure à la date de sortie.
 export const misAJourLe = (a: Article) => {

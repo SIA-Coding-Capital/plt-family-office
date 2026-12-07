@@ -15,7 +15,7 @@ const groupes = CATEGORIES.map((c) => {
   const tous = articles.filter((a) => grappe(a) === c.nom);
   const autres = tous.filter((a) => !recents.includes(a));
   const choix = (autres.length ? autres : tous).slice(0, NB_PAR_CATEGORIE);
-  return { c, total: tous.length, liste: choix.sort((a, b) => b.data.ordre_publication - a.data.ordre_publication) };
+  return { c, total: tous.length, liste: choix };
 }).filter((x) => x.total);
 const titre = 'Le Journal : gestion de patrimoine, transmission et fiscalité';
 const description =
