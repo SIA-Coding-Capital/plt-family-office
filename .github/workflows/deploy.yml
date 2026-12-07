@@ -41,6 +41,7 @@ jobs:
           BASE_PATH: /
           PUBLICATION_START: ${{ vars.PUBLICATION_START || '2026-10-20' }}
           PUBLICATION_FIRST_BATCH: ${{ vars.PUBLICATION_FIRST_BATCH || '10' }}
+          PUBLICATION_RYTHME_DEBUT: ${{ vars.PUBLICATION_RYTHME_DEBUT || '2026-12-08' }}
       - name: Domaine personnalisé
         run: echo "${{ vars.CUSTOM_DOMAIN || 'www.plt-family-office.com' }}" > dist/CNAME
       - name: Pages nouvelles pour IndexNow
