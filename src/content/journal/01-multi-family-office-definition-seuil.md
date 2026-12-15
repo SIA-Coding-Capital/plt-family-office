@@ -28,6 +28,7 @@ liens_internes:
   - /journal/holding-patrimoniale-quand-la-creer
   - /journal/honoraires-ou-retrocessions
   - /journal/private-equity-particulier
+  - /journal/charte-familiale-gouvernance-patrimoine
 videos:
   - id: 0-_Yi9J2eXM
     titre: "Entre 1M€ et 30M€ le Multi Family Office fait-il sens ?"
@@ -112,7 +113,7 @@ Un multi family office réunit ainsi les savoir-faire d'un single family office 
 - planification successorale et [transmission entre générations](/journal/cas-pratique-reduire-droits-succession) ;
 - coordination des intervenants extérieurs : banquiers, notaires, avocats, experts-comptables.
 
-Un vrai multi family office ne se limite pas aux placements. Il accompagne aussi une famille sur une expatriation, la cession ou le développement d'une entreprise, la mise en place d'une gouvernance familiale quand plusieurs générations sont impliquées, ou la gestion d'actifs atypiques comme de l'immobilier à l'étranger ou des participations non cotées.
+Un vrai multi family office ne se limite pas aux placements. Il accompagne aussi une famille sur une expatriation, la cession ou le développement d'une entreprise, la mise en place d'une [gouvernance familiale](/journal/charte-familiale-gouvernance-patrimoine) quand plusieurs générations sont impliquées, ou la gestion d'actifs atypiques comme de l'immobilier à l'étranger ou des participations non cotées.
 
 ## Raisonner en système, pas en produits
 

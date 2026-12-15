@@ -28,6 +28,7 @@ liens_internes:
   - /journal/donation-partage-ou-donation-simple
   - /journal/bareme-droits-succession-2026
   - /journal/parler-transmission-famille
+  - /journal/donation-au-dernier-vivant
 videos:
   - id: dJ9yXONnr5M
     titre: "Comment Éviter 400 000 € de Frais de Succession en Toute Légalité"
@@ -99,7 +100,7 @@ Vos enfants sont héritiers réservataires : une part minimale de votre patrimoi
 | 2 | 2/3 | 1/3 |
 | 3 et plus | 3/4 | 1/4 |
 
-Pour élargir les droits du conjoint, la **donation entre époux** (ou une clause du testament) lui ouvre trois options au décès (article 1094-1 du Code civil) : la quotité disponible en pleine propriété, un quart en pleine propriété et trois quarts en usufruit, ou l'usufruit de la totalité.
+Pour élargir les droits du conjoint, la **[donation entre époux](/journal/donation-au-dernier-vivant)** (ou une clause du testament) lui ouvre trois options au décès (article 1094-1 du Code civil) : la quotité disponible en pleine propriété, un quart en pleine propriété et trois quarts en usufruit, ou l'usufruit de la totalité.
 
 Dans l'exemple de Paul, avec deux enfants, Claire pourrait ainsi recevoir 400 000 € en pleine propriété, ou l'usufruit de l'ensemble.
 

@@ -29,6 +29,8 @@ liens_internes:
   - /journal/holding-patrimoniale-quand-la-creer
   - /journal/obligations-grandes-fortunes
   - /journal/placer-tresorerie-entreprise
+  - /journal/ifi-calcul-bareme-reduire
+  - /journal/scpi-nue-propriete
 videos:
   - id: A1gOvHMmxBk
     titre: "1M€ à 10M€ de patrimoine : l'allocation intelligente pour 2026"
@@ -134,7 +136,7 @@ Un écart de 1,25 point de frais représente environ **540 000 €** au bout de 
 
 ## Et l'IFI ?
 
-Un million d'euros de placements financiers n'est pas soumis à l'impôt sur la fortune immobilière. Seul l'immobilier, détenu directement ou via des sociétés et fonds immobiliers, entre dans son calcul, au-delà de 1,3 million d'euros de patrimoine immobilier net.
+Un million d'euros de placements financiers n'est pas soumis à l'impôt sur la fortune immobilière. Seul l'immobilier, détenu directement ou via des sociétés et fonds immobiliers, entre dans son calcul, au-delà de 1,3 million d'euros de patrimoine immobilier net. Des parts de SCPI achetées en nue-propriété n'y entrent pas pendant la durée du démembrement, comme nous l'expliquons dans [SCPI en nue-propriété : investir sans fiscalité ni IFI](/journal/scpi-nue-propriete). Le barème, la décote et les leviers pour le réduire sont détaillés dans notre guide sur [le calcul de l'IFI](/journal/ifi-calcul-bareme-reduire).
 
 ## Organiser le suivi
 

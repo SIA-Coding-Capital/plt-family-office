@@ -28,6 +28,7 @@ liens_internes:
   - /journal/diversification-devises-risque-change
   - /journal/etf-ou-gestion-active
   - /journal/verifier-qualite-fonds-quantalys-morningstar
+  - /journal/participer-introduction-en-bourse
 videos:
   - id: A1gOvHMmxBk
     titre: "1M€ à 10M€ de patrimoine : l'allocation intelligente pour 2026"
@@ -72,7 +73,7 @@ On distingue souvent les **small caps value**, des entreprises rentables qui se 
 
 ## Pourquoi les petites valeurs méritent-elles une place ?
 
-**1. Elles sont peu suivies.** Une grande capitalisation américaine est analysée par des dizaines de professionnels ; une petite société industrielle polonaise ou japonaise, parfois par aucun. Moins d'analystes, c'est plus d'écarts entre le prix et la valeur, donc plus d'occasions pour l'investisseur qui fait son travail. C'est le terrain où la sélection active garde un avantage, comme nous l'expliquons dans [ETF ou gestion active](/journal/etf-ou-gestion-active).
+**1. Elles sont peu suivies.** Une grande capitalisation américaine est analysée par des dizaines de professionnels ; une petite société industrielle polonaise ou japonaise, parfois par aucun. Moins d'analystes, c'est plus d'écarts entre le prix et la valeur, donc plus d'occasions pour l'investisseur qui fait son travail. C'est le terrain où la sélection active garde un avantage, comme nous l'expliquons dans [ETF ou gestion active](/journal/etf-ou-gestion-active). Beaucoup de ces sociétés entrent en Bourse par une petite introduction, à laquelle un particulier peut souscrire : voir [comment participer à une introduction en Bourse](/journal/participer-introduction-en-bourse).
 
 **2. La recherche a documenté un « effet taille ».** Rolf Banz en 1981, puis Eugene Fama et Kenneth French en 1992, ont observé que les actions de petites entreprises avaient, sur longue période, rapporté davantage que celles des grandes. Cette prime fait débat : elle est irrégulière, et les petites valeurs peuvent faire moins bien que les grandes pendant de longues années. Elle est en revanche plus marquée lorsqu'on combine petite taille et valorisation faible.
 

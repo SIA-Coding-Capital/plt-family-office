@@ -30,6 +30,7 @@ liens_internes:
   - /journal/frais-caches-assurance-vie
   - /journal/private-equity-particulier
   - /journal/verifier-qualite-fonds-quantalys-morningstar
+  - /journal/contrat-de-capitalisation
 videos:
   - id: z-pAIMtxv1w
     titre: "Assurance-vie luxembourgeoise : La Faille Légale que 99% des investisseurs oublient"
@@ -103,6 +104,8 @@ Pour un résident français, cela signifie que le contrat luxembourgeois bénéf
 - aucun impôt tant que vous ne retirez rien, même en cas d'arbitrage, sur les supports en unités de compte ;
 - en cas de retrait, seule la part de gains contenue dans le retrait est taxée ;
 - au décès, les mêmes [abattements de 152 500 € par bénéficiaire](/journal/assurance-vie-succession-clause-beneficiaire) pour les versements avant 70 ans.
+
+Les assureurs luxembourgeois proposent aussi des contrats de capitalisation, sans assuré ni bénéficiaire, que l'on peut donner de son vivant : c'est l'objet de notre article sur [le contrat de capitalisation](/journal/contrat-de-capitalisation).
 
 Et si vous vous installez un jour à l'étranger, à Dubaï, à Maurice ou ailleurs, le contrat suit simplement la fiscalité de votre nouveau pays de résidence. Un contrat français, lui, peut continuer à être imposé en France selon la convention fiscale, alors que vous ne bénéficiez plus de ses services. Pour quiconque envisage une [expatriation](/journal/assurance-vie-expatriation), c'est un levier de simplification considérable.
 

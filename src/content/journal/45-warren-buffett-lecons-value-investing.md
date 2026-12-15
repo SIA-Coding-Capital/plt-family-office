@@ -28,6 +28,7 @@ liens_internes:
   - /journal/allocation-patrimoine-grandes-fortunes
   - /journal/holding-patrimoniale-quand-la-creer
   - /journal/assurance-vie-luxembourgeoise
+  - /journal/participer-introduction-en-bourse
 faq:
   - q: "Quelle a été la performance de Warren Buffett ?"
     r: "Selon le rapport annuel 2025 de Berkshire Hathaway, la valeur de marché de l'action a progressé de 19,7 % par an en moyenne de 1965 à 2025, contre 10,5 % pour le S&P 500 dividendes réinvestis. Sur 61 ans, cela représente une hausse cumulée d'environ 6,1 millions de pourcents."
@@ -99,7 +100,7 @@ Ces lettres sont bien plus qu'un compte rendu financier. Pour un chef d'entrepri
 
 Être connecté en permanence aux tendances rend plus facile que jamais d'y céder. La force de Buffett était l'inverse : une philosophie **contracyclique**.
 
-Ses derniers mouvements l'illustrent. En 2026, alors que le marché vendait les éditeurs de logiciels pour se ruer sur l'intelligence artificielle, Berkshire Hathaway a investi 600 millions de dollars lors de l'introduction en Bourse de **Bending Spoons**, le groupe italien qui rachète et redresse des logiciels délaissés, puis 330 millions de plus en octobre, pour porter sa participation à environ 4 %.
+Ses derniers mouvements l'illustrent. En 2026, alors que le marché vendait les éditeurs de logiciels pour se ruer sur l'intelligence artificielle, Berkshire Hathaway a investi 600 millions de dollars lors de l'[introduction en Bourse](/journal/participer-introduction-en-bourse) de **Bending Spoons**, le groupe italien qui rachète et redresse des logiciels délaissés, puis 330 millions de plus en octobre, pour porter sa participation à environ 4 %.
 
 J'ai eu la chance de découvrir tôt le value investing. Un de mes oncles, du métier, m'avait dit : si tu te passionnes pour la finance, intéresse-toi au value investing, c'est la seule stratégie qui existait il y a 80 ans et qui existera encore dans 80 ans. Je n'ai pas changé d'avis. Le style value connaît de longues traversées du désert, comme dans les années 2010 face aux géants technologiques américains, mais son principe ne dépend d'aucune mode. La question de la gestion active face à l'indiciel est détaillée dans [ETF ou gestion active](/journal/etf-ou-gestion-active).
 

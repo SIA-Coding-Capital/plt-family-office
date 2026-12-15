@@ -26,6 +26,7 @@ liens_internes:
   - /journal/holding-patrimoniale-quand-la-creer
   - /journal/multi-family-office-definition
   - /journal/parler-transmission-famille
+  - /journal/charte-familiale-gouvernance-patrimoine
 videos:
   - id: 0-_Yi9J2eXM
     titre: "Entre 1M€ et 30M€ le Multi Family Office fait-il sens ?"
@@ -79,7 +80,7 @@ Un détail témoigne de cette volonté de durer : en **1516**, Jakob Fugger fond
 
 ## Les Rothschild : la famille comme réseau
 
-Entre la fin du XVIIIe siècle et les années 1820, les cinq fils de Mayer Amschel Rothschild, banquier à Francfort, s'établissent dans cinq places financières : Francfort, Londres, Paris, Vienne et Naples. Chaque maison est autonome, mais toutes se coordonnent, partagent l'information et associent leurs capitaux. L'historien Niall Ferguson a retracé cette organisation, où la gouvernance familiale (alliances, règles de succession, discrétion) est aussi importante que la finance.
+Entre la fin du XVIIIe siècle et les années 1820, les cinq fils de Mayer Amschel Rothschild, banquier à Francfort, s'établissent dans cinq places financières : Francfort, Londres, Paris, Vienne et Naples. Chaque maison est autonome, mais toutes se coordonnent, partagent l'information et associent leurs capitaux. L'historien Niall Ferguson a retracé cette organisation, où la [gouvernance familiale](/journal/charte-familiale-gouvernance-patrimoine) (alliances, règles de succession, discrétion) est aussi importante que la finance.
 
 On retrouve là deux idées centrales du family office : penser le patrimoine à l'échelle de la famille entière, et organiser la transmission du pouvoir autant que celle de l'argent.
 

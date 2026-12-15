@@ -28,6 +28,7 @@ liens_internes:
   - /journal/donation-partage-ou-donation-simple
   - /journal/family-office-ou-banque-privee
   - /journal/multi-family-office-definition
+  - /journal/participer-introduction-en-bourse
 videos:
   - id: A1gOvHMmxBk
     titre: "1M€ à 10M€ de patrimoine : l'allocation intelligente pour 2026"
@@ -72,7 +73,7 @@ Deux enseignements en découlent :
 1. la classe d'actifs dans son ensemble a largement rémunéré l'immobilisation du capital ;
 2. **l'écart entre les gérants est énorme**, bien plus que sur les actions cotées. Choisir le bon fonds compte autant que choisir d'investir.
 
-Le private equity a aussi souvent montré de la résilience lors des crises (bulle internet, crise financière, Covid, guerre en Ukraine), des années où les marchés cotés souffraient. C'est un vrai facteur de diversification.
+Le private equity a aussi souvent montré de la résilience lors des crises (bulle internet, crise financière, Covid, guerre en Ukraine), des années où les marchés cotés souffraient. C'est un vrai facteur de diversification. L'une des sorties possibles pour ces fonds est l'introduction en Bourse, à laquelle un particulier peut aussi [participer en souscrivant au moment de la cotation](/journal/participer-introduction-en-bourse).
 
 ## Pourquoi le private equity reste fermé aux particuliers
 

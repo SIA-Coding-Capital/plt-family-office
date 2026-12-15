@@ -27,6 +27,7 @@ liens_internes:
   - /journal/frais-caches-assurance-vie
   - /journal/gestion-de-fortune-300000-euros
   - /journal/verifier-qualite-fonds-quantalys-morningstar
+  - /journal/produits-structures
 videos:
   - id: kRNe9rGqKyA
     titre: "Comment les Vrais Riches Gèrent Leur Argent (Spoiler : Adieu les Banques Privées)"
@@ -71,7 +72,7 @@ Nous avons présenté les deux modèles en quelques lignes dans [family office o
 
 Une rétrocession est la part des frais d'un produit financier que la société de gestion ou l'assureur reverse au distributeur qui l'a placé. Vous ne la voyez pas sur une facture : elle est prélevée dans les frais courants du fonds ou dans les frais de gestion du contrat d'assurance-vie.
 
-Concrètement, un fonds actions qui affiche 1,8 % de frais courants par an ne garde pas tout : une partie, parfois substantielle, revient au conseiller ou à la banque qui vous l'a vendu. Même logique pour les frais annuels d'un contrat d'assurance-vie, partagés entre l'assureur et le courtier.
+Concrètement, un fonds actions qui affiche 1,8 % de frais courants par an ne garde pas tout : une partie, parfois substantielle, revient au conseiller ou à la banque qui vous l'a vendu. Même logique pour les frais annuels d'un contrat d'assurance-vie, partagés entre l'assureur et le courtier. Pour un produit structuré, la rémunération du distributeur est intégrée au prix et prélevée en une seule fois à la souscription, comme nous l'expliquons dans [notre guide des produits structurés](/journal/produits-structures).
 
 C'est le **modèle dominant en France**, rappelle Christophe Faglin, cofondateur de PLT Family Office et ancien banquier privé. Il a un avantage réel : pas de TVA, pas de facture séparée. Et une limite structurelle : la rémunération du conseiller dépend des produits qu'il choisit.
 

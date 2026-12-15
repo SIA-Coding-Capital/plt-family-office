@@ -24,6 +24,8 @@ liens_internes:
   - /journal/demembrement-propriete-donation-nue-propriete
   - /journal/sci-familiale-transmission
   - /journal/transmettre-petits-enfants
+  - /journal/ifi-calcul-bareme-reduire
+  - /journal/scpi-nue-propriete
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -63,7 +65,7 @@ La donation temporaire d'usufruit est un **acte notarié par lequel le propriét
 
 Rappelons que l'usufruit est le droit d'utiliser un bien ou d'en percevoir les fruits, comme les loyers ou les dividendes. Dans le [démembrement classique](/journal/demembrement-propriete-donation-nue-propriete), on donne la nue-propriété et l'on garde l'usufruit jusqu'à son décès. Ici, c'est l'inverse, et pour un temps seulement : le donateur garde la nue-propriété, et l'usufruit lui revient au terme convenu.
 
-Deux règles civiles à connaître : l'usufruit d'une personne physique s'éteint de toute façon à son décès, même avant le terme prévu ; et l'usufruit consenti à une personne morale ne peut dépasser trente ans.
+Deux règles civiles à connaître : l'usufruit d'une personne physique s'éteint de toute façon à son décès, même avant le terme prévu ; et l'usufruit consenti à une personne morale ne peut dépasser trente ans. Le démembrement temporaire existe aussi sans donation, à l'achat : c'est le principe de la [SCPI en nue-propriété](/journal/scpi-nue-propriete), dont l'usufruit est acquis pour quelques années par un investisseur institutionnel.
 
 ## Combien vaut un usufruit temporaire ?
 
@@ -94,7 +96,7 @@ Trois conditions sont indispensables : l'enfant ne doit pas être rattaché au f
 
 ## Cas d'usage n° 2 : donner l'usufruit à une fondation
 
-Un contribuable soumis à l'IFI peut donner pour quelques années l'usufruit d'un bien de rapport à une fondation ou une association reconnue d'utilité publique.
+Un contribuable soumis à l'[impôt sur la fortune immobilière](/journal/ifi-calcul-bareme-reduire) peut donner pour quelques années l'usufruit d'un bien de rapport à une fondation ou une association reconnue d'utilité publique.
 
 - La donation est **exonérée de droits** pour ces organismes.
 - Les revenus du bien ne sont plus imposés chez le donateur.

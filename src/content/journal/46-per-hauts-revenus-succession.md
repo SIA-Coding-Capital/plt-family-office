@@ -23,6 +23,7 @@ liens_internes:
   - /journal/remuneration-dirigeant-salaire-dividendes
   - /journal/investir-1-million-euros
   - /journal/audit-patrimonial
+  - /journal/scpi-nue-propriete
 faq:
   - q: "Quel est le plafond de déduction du PER en 2026 ?"
     r: "Pour un salarié, 10 % des revenus professionnels nets de 2025, dans la limite de 37 680 € et avec un minimum de 4 710 €. Le montant exact figure sur votre avis d'imposition, à la rubrique « plafond épargne retraite », qui ajoute les plafonds non utilisés des années précédentes."
@@ -128,7 +129,7 @@ Vérifiez aussi la gestion par défaut. La loi impose une gestion pilotée, qui 
 5. Relisez la clause bénéficiaire.
 6. Versez quelques jours avant le 31 décembre, le temps que l'assureur enregistre l'opération.
 
-Un PER s'inscrit dans une stratégie d'ensemble : il ne remplace ni l'assurance-vie, ni une réflexion sur [l'allocation de votre patrimoine](/journal/investir-1-million-euros). C'est l'un des points que nous examinons systématiquement lors d'un [audit patrimonial](/journal/audit-patrimonial).
+Un PER s'inscrit dans une stratégie d'ensemble : il ne remplace ni l'assurance-vie, ni une réflexion sur [l'allocation de votre patrimoine](/journal/investir-1-million-euros). Pour préparer la retraite sans revenus imposables d'ici là, la [SCPI en nue-propriété](/journal/scpi-nue-propriete) est une piste complémentaire, sans déduction à l'entrée. C'est l'un des points que nous examinons systématiquement lors d'un [audit patrimonial](/journal/audit-patrimonial).
 
 ## En résumé
 

@@ -26,6 +26,8 @@ liens_internes:
   - /journal/demembrement-propriete-donation-nue-propriete
   - /journal/donation-partage-ou-donation-simple
   - /journal/qui-herite-succession-couple-sans-enfant
+  - /journal/charte-familiale-gouvernance-patrimoine
+  - /journal/testament-reserve-hereditaire-quotite-disponible
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -60,7 +62,7 @@ Deux raisons reviennent sans cesse :
 - **« On a le temps. »** La transmission semble une affaire de fin de vie. C'est faux : les outils les plus efficaces ([démembrement](/journal/demembrement-propriete-donation-nue-propriete), [abattements renouvelables tous les 15 ans](/journal/abattement-donation-15-ans)) sont d'autant plus puissants qu'on les utilise tôt.
 - **Le malaise.** Même les professionnels du patrimoine le ressentent quand il s'agit de leurs propres parents. Christophe Faglin, qui accompagne des familles depuis plus de quinze ans, le reconnaît : avec ses proches, il n'aborde jamais le sujet de lui-même et attend qu'ils viennent vers lui.
 
-Or la France favorise ceux qui anticipent. Et si vous ne choisissez pas vos héritiers, la loi le fait pour vous. Voir [qui hérite si rien n'est prévu](/journal/qui-herite-succession-couple-sans-enfant).
+Or la France favorise ceux qui anticipent. Et si vous ne choisissez pas vos héritiers, la loi le fait pour vous. Voir [qui hérite si rien n'est prévu](/journal/qui-herite-succession-couple-sans-enfant). Et même un testament ne permet pas de tout décider seul : il doit respecter [la réserve héréditaire et la quotité disponible](/journal/testament-reserve-hereditaire-quotite-disponible).
 
 ## Avec ses parents : parler de patrimoine, pas de succession
 
@@ -82,7 +84,7 @@ Quelques repères aident à décider :
 
 - **Expliquer ses choix évite les malentendus.** Pourquoi tel enfant a reçu tel bien, pourquoi on a choisi l'indivision ou des lots séparés. Une fois parti, on ne peut plus rien expliquer. Voir [donation-partage ou donation simple](/journal/donation-partage-ou-donation-simple).
 - **On peut transmettre sans tout livrer.** Une donation peut prévoir que les fonds ne seront disponibles qu'à 25 ans, ou réservés à l'achat d'une résidence principale.
-- **L'éducation financière se transmet aussi.** Dans beaucoup de familles aristocratiques ou entrepreneuriales, il existe une culture familiale forte (cousinades, traditions) mais le patrimoine reste un sujet non abordé. C'est souvent là que les choses se perdent d'une génération à l'autre.
+- **L'éducation financière se transmet aussi.** Dans beaucoup de familles aristocratiques ou entrepreneuriales, il existe une culture familiale forte (cousinades, traditions) mais le patrimoine reste un sujet non abordé. C'est souvent là que les choses se perdent d'une génération à l'autre. Une [charte familiale](/journal/charte-familiale-gouvernance-patrimoine) permet d'écrire ces règles et d'associer progressivement les jeunes générations.
 
 ## Les bons moments pour ouvrir la discussion
 
