@@ -166,6 +166,12 @@ Non. La note mesure le passé, pas l'avenir, et ne dit rien de l'adéquation du 
 - Règlement (UE) n° 1286/2014 du 26 novembre 2014 (document d'informations clés, dit PRIIPs)
 - S&P Dow Jones Indices, *SPIVA Europe Scorecard*
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Les frais cachés de l'assurance-vie](/journal/frais-caches-assurance-vie) : calculer ce que vous payez vraiment, couche par couche

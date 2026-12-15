@@ -168,6 +168,12 @@ Un single family office est dédié à une seule famille, qui en supporte seule 
 - UBS, *Global Family Office Report* (rapport annuel)
 - Rockefeller Capital Management, historique du family office fondé en 1882
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Family office ou banque privée : comment choisir ?](/journal/family-office-ou-banque-privee) : comparer indépendance, frais et suivi dans la durée

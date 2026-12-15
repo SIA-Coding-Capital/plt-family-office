@@ -156,6 +156,12 @@ L'administration peut invoquer l'abus de droit si la donation n'a pas de réalit
 - Article 1400 du Code général des impôts (taxe foncière due par l'usufruitier)
 - Article L. 64 du Livre des procédures fiscales (abus de droit)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Démembrement de propriété : transmettre avec une décote légale](/journal/demembrement-propriete-donation-nue-propriete) : le schéma inverse, donner la nue-propriété et garder l'usufruit

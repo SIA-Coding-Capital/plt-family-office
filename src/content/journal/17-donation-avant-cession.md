@@ -159,6 +159,12 @@ Non. Si le prix revient au donateur, par un prêt, un compte qu'il contrôle ou 
 - Article L. 64 du Livre des procédures fiscales (abus de droit) et article 1729 du Code général des impôts (majorations)
 - Article 1589 du Code civil (formation de la vente)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Holding patrimoniale : quand la créer](/journal/holding-patrimoniale-quand-la-creer) : l'apport-cession pour réinvestir le prix sans impôt immédiat

@@ -169,6 +169,12 @@ Le fonds en euros garantit le capital mais son rendement est lissé et souvent i
 - Article L. 136-8 du Code de la sécurité sociale (CSG sur les revenus du patrimoine et de placement)
 - UBS, *Global Family Office Report* et études sur les investisseurs fortunés
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Comment investissent les grandes fortunes](/journal/allocation-patrimoine-grandes-fortunes) : la place des obligations dans l'allocation complète

@@ -164,6 +164,12 @@ Oui si vous voulez déduire le versement de vos revenus 2026. Un versement daté
 - Article 990 I et article 757 B du Code général des impôts (transmission des PER assurantiels)
 - Articles L. 224-1 et suivants du Code monétaire et financier (plan d'épargne retraite)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Assurance-vie et succession : 152 500 € par bénéficiaire, et après ?](/journal/assurance-vie-succession-clause-beneficiaire) : les deux régimes de transmission, avant et après 70 ans

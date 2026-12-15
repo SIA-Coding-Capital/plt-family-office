@@ -160,6 +160,12 @@ Regardez sa performance en 2022, son pire repli historique, sa corrélation avec
 - Autorité des marchés financiers (amf-france.org), fiches sur les fonds d'investissement alternatifs
 - UBS, *Global Family Office Report* et études sur les investisseurs fortunés
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Obligations : pourquoi les grandes fortunes y sont revenues](/journal/obligations-grandes-fortunes) : l'autre composante de la poche prudente

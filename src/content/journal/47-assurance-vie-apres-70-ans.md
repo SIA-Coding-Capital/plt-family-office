@@ -138,6 +138,12 @@ Oui, si les primes sont manifestement exagérées au regard des revenus et du pa
 - Article 796-0 bis du Code général des impôts (exonération du conjoint et du partenaire de Pacs)
 - Article 777 du Code général des impôts (barème des droits de succession)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Assurance-vie et succession : 152 500 € par bénéficiaire, et après ?](/journal/assurance-vie-succession-clause-beneficiaire) : le régime des versements avant 70 ans

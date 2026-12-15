@@ -158,6 +158,12 @@ Les mêmes que pour tout crédit lombard, l'appel de marge en tête, auxquels s'
 - Article 200 A du Code général des impôts (prélèvement forfaitaire unique)
 - Article 212 bis du Code général des impôts (limitation de la déductibilité des charges financières des sociétés)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Crédit lombard : fonctionnement, taux, risques et vrais usages](/journal/credit-lombard) : ratios, appel de marge et marges de sécurité

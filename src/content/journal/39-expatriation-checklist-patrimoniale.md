@@ -168,6 +168,12 @@ C'est possible, mais l'immobilier français reste imposé en France : revenus fo
 - Portugal : article 58-A du Statut des avantages fiscaux (IFICI), issu de la loi n° 82/2023
 - Suisse : article 14 de la loi fédérale sur l'impôt fédéral direct (imposition d'après la dépense)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Quitter la France pour sa succession ?](/journal/quitter-la-france-succession-exit-tax) : exit tax, résidence fiscale et limites

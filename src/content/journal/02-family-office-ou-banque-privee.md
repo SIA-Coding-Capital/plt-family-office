@@ -169,6 +169,12 @@ L'honoraire garantit l'indépendance mais supporte la TVA. La rétrocession n'a 
 - S&P Dow Jones Indices, *SPIVA Scorecard*
 - Quantalys et Morningstar, notation des fonds
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Multi family office : définition et seuil de patrimoine](/journal/multi-family-office-definition) : comprendre ce qu'apporte une structure dédiée entre 1 et 30 M€

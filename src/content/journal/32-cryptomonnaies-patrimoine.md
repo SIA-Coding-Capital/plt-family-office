@@ -178,6 +178,12 @@ Non. En France, elles entrent dans la succession comme les autres actifs, au bar
 - Directive (UE) 2023/2226 du 17 octobre 2023 (DAC8, échange d'informations sur les crypto-actifs)
 - Loi de financement de la sécurité sociale pour 2026 (hausse de la CSG sur les revenus du capital)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Comment investissent les grandes fortunes](/journal/allocation-patrimoine-grandes-fortunes) : la place des cryptos dans une allocation complète

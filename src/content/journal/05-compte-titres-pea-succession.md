@@ -165,6 +165,12 @@ Souvent des titres en plus-value : la donation efface la plus-value latente, et 
 - Article 150-0 D du Code général des impôts (prix d'acquisition des titres reçus par donation ou succession)
 - Article L. 221-30 et suivants du Code monétaire et financier (PEA)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Assurance-vie et succession : 152 500 € par bénéficiaire](/journal/assurance-vie-succession-clause-beneficiaire) : avant ou après 70 ans, et la clause bénéficiaire démembrée

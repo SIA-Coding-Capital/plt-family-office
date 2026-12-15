@@ -181,6 +181,12 @@ Souvent des dizaines, parfois des centaines de milliers d'euros, surtout sur la 
 - Article 784 du Code général des impôts (rappel des donations de moins de 15 ans)
 - Article 990 I du Code général des impôts (assurance-vie, versements avant 70 ans)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Comment parler de succession avec ses parents](/journal/parler-transmission-famille) : proposer un audit patrimonial plutôt qu'un audit successoral

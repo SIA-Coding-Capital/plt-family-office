@@ -183,6 +183,12 @@ Une donation doit être passée devant notaire, sauf exceptions comme le don man
 - Article 931 du Code civil (forme notariée des donations)
 - Registre ORIAS (orias.fr) et listes de l'AMF
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Family office ou banque privée : comment choisir ?](/journal/family-office-ou-banque-privee) : indépendance, frais et stabilité de la relation

@@ -160,6 +160,12 @@ Rarement pour cette seule raison. Une transmission anticipée bien organisée en
 - Article 964 du Code général des impôts (IFI des non-résidents sur leurs biens immobiliers en France)
 - Loi n° 2026-103 du 19 février 2026 de finances pour 2026
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [S'expatrier : la check-list patrimoniale](/journal/expatriation-checklist-patrimoniale) : Dubaï, Maurice, Portugal, Suisse, les points à régler avant de partir

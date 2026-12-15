@@ -165,6 +165,12 @@ Elle reçoit les dividendes de la société d'exploitation presque sans impôt g
 - Article L. 380-2 du Code de la sécurité sociale (cotisation subsidiaire maladie)
 - Article 224 du Code général des impôts (contribution différentielle sur les hauts revenus)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Holding patrimoniale : quand la créer, et quand l'éviter](/journal/holding-patrimoniale-quand-la-creer) : les cas où elle a vraiment du sens

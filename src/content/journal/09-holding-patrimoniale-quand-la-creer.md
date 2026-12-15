@@ -163,6 +163,12 @@ Non. Les gains seraient taxés à l'impôt sur les sociétés puis à la sortie,
 - Article 219 I a quinquies du Code général des impôts (plus-values sur titres de participation)
 - Article 787 B du Code général des impôts (pacte Dutreil)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Cas pratique : diviser ses droits de succession par six](/journal/cas-pratique-reduire-droits-succession) : de 295 000 € à 45 000 € de droits, calcul détaillé

@@ -154,6 +154,12 @@ Après un abattement de 7 967 €, un neveu ou une nièce paie 55 % de droits de
 - Article 777 du Code général des impôts (barèmes)
 - Article 796-0 bis du Code général des impôts (exonération du conjoint et du partenaire de Pacs)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Assurance-vie et succession : 152 500 € par bénéficiaire](/journal/assurance-vie-succession-clause-beneficiaire) : avant ou après 70 ans, et la clause bénéficiaire démembrée

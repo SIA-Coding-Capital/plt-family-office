@@ -208,6 +208,12 @@ Pas forcément. Bien négocié, avec des titres vifs, des ETF et des parts insti
 - Article 1736 du Code général des impôts (amende pour défaut de déclaration)
 - Article L. 612-33 du Code monétaire et financier (mesures dites « Sapin 2 »)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Crédit lombard : fonctionnement, taux et risques](/journal/credit-lombard) : emprunter sans vendre ses placements, et éviter l'appel de marge

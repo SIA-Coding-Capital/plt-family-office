@@ -163,6 +163,12 @@ Les deux expressions se recoupent. En banque, la gestion de fortune désigne le 
 - Seuils d'accès à la gestion de fortune : pratiques de marché des banques privées, non fixées par un texte (ordres de grandeur)
 - Calculs de capitalisation : intérêts composés, rendements nets supposés constants
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Multi family office : définition et seuil de patrimoine](/journal/multi-family-office-definition) : pourquoi la mutualisation rend l'expertise accessible

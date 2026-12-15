@@ -181,6 +181,12 @@ Non. Elles permettent d'accéder au conseil sans payer de TVA ni de facture sép
 - Article L. 541-8-1 du Code monétaire et financier (règles de bonne conduite des CIF)
 - Article 278 du Code général des impôts (taux normal de TVA de 20 %)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Les frais cachés de l'assurance-vie](/journal/frais-caches-assurance-vie) : calculer ce que vous payez vraiment, niveau par niveau

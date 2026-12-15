@@ -152,6 +152,12 @@ Oui, un contrat d'assurance-vie luxembourgeois peut être libellé dans une autr
 - Article 150-0 D du Code général des impôts (détermination des plus-values de cession de valeurs mobilières)
 - MSCI, fiche de l'indice MSCI World (répartition par pays)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Comment investissent les grandes fortunes](/journal/allocation-patrimoine-grandes-fortunes) : dédollarisation et place de l'Asie dans l'allocation

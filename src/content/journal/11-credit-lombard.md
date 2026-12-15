@@ -207,6 +207,12 @@ Les bonnes conditions commencent autour de 400 000 € empruntés, soit 600 000 
 - European Money Markets Institute, taux Euribor (emmi-benchmarks.eu)
 - Articles L. 211-20 du Code monétaire et financier et 2355 du Code civil (nantissement)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Assurance-vie luxembourgeoise : avantages, frais et pièges](/journal/assurance-vie-luxembourgeoise) : sécurité, neutralité fiscale et vrais frais
