@@ -27,6 +27,7 @@ liens_internes:
   - /journal/pacte-dutreil-transmission-entreprise
   - /journal/preparer-cession-entreprise
   - /journal/transmettre-petits-enfants
+  - /journal/contrat-de-capitalisation
 videos:
   - id: dJ9yXONnr5M
     titre: "Comment Éviter 400 000 € de Frais de Succession en Toute Légalité"
@@ -109,7 +110,7 @@ Christophe Faglin insiste sur ce point : l'opération doit être organisée avec
 
 Oui, et l'on combine alors la purge de la plus-value avec la décote du [démembrement de propriété](/journal/demembrement-propriete-donation-nue-propriete). À la vente, le prix est lui-même démembré : il faut décider ce qu'il devient.
 
-Deux solutions existent. Le prix peut être **réinvesti dans un placement lui-même démembré** (portefeuille de titres, contrat de capitalisation), ce qui préserve la répartition des droits. Il peut aussi faire l'objet d'un **quasi-usufruit** : le parent dispose du prix et les enfants détiennent une créance de restitution, à faire valoir au décès.
+Deux solutions existent. Le prix peut être **réinvesti dans un placement lui-même démembré** (portefeuille de titres, [contrat de capitalisation](/journal/contrat-de-capitalisation)), ce qui préserve la répartition des droits. Il peut aussi faire l'objet d'un **quasi-usufruit** : le parent dispose du prix et les enfants détiennent une créance de restitution, à faire valoir au décès.
 
 > **Attention : le régime a été modifié récemment.** Depuis la loi de finances pour 2024, la dette de restitution d'un quasi-usufruit portant sur le prix de cession d'un bien démembré n'est en principe plus déductible de la succession du parent, sauf à démontrer que l'opération n'avait pas un objectif principalement fiscal. Le quasi-usufruit sur prix de cession a donc perdu une grande partie de son intérêt : la solution du réinvestissement démembré est souvent plus sûre.
 

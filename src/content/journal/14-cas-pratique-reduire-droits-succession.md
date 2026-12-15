@@ -29,6 +29,7 @@ liens_internes:
   - /journal/holding-patrimoniale-quand-la-creer
   - /journal/parler-transmission-famille
   - /journal/qui-herite-succession-couple-sans-enfant
+  - /journal/groupement-forestier-viticole-transmission
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -124,6 +125,7 @@ Le travail ne s'arrête pas là. Pour un multi-entrepreneur, d'autres leviers re
 - **La holding.** Ses parts peuvent elles aussi être transmises progressivement. Voir [holding patrimoniale](/journal/holding-patrimoniale-quand-la-creer).
 - **La [donation temporaire d'usufruit](/journal/donation-temporaire-usufruit)**, dans certaines situations.
 - **Le renouvellement des abattements** tous les 15 ans : à 36 ans, il peut espérer les utiliser plusieurs fois. Voir [la règle des 15 ans](/journal/abattement-donation-15-ans).
+- **Les actifs forestiers ou viticoles**, pour une petite partie du patrimoine : les [parts de groupements forestiers ou viticoles](/journal/groupement-forestier-viticole-transmission) se transmettent avec 75 % d'exonération, en contrepartie d'engagements de long terme.
 
 ## Les trois leçons de ce cas
 

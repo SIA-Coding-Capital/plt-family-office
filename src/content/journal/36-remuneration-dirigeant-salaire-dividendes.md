@@ -25,6 +25,7 @@ liens_internes:
   - /journal/credit-lombard-dirigeants-non-residents
   - /journal/preparer-cession-entreprise
   - /journal/audit-patrimonial
+  - /journal/taxe-holdings-patrimoniales
 videos:
   - id: kRNe9rGqKyA
     titre: "Comment les Vrais Riches Gèrent Leur Argent (Spoiler : Adieu les Banques Privées)"
@@ -114,7 +115,7 @@ Reprenons l'exemple : sur 116 750 € remontés dans la holding, l'impôt est d'
 Deux réserves :
 
 - l'argent qui reste dans la holding n'est pas à votre disposition personnelle : le jour où vous le sortez, le PFU s'applique ;
-- la holding a un coût (comptabilité, banque, juridique) et n'a pas de sens pour loger une épargne personnelle. Ouvrir un compte-titres en société avec de l'argent déjà détenu à titre privé n'apporte rien.
+- la holding a un coût (comptabilité, banque, juridique) et n'a pas de sens pour loger une épargne personnelle. Ouvrir un compte-titres en société avec de l'argent déjà détenu à titre privé n'apporte rien. Y loger des biens d'usage personnel expose en outre à la [taxe sur les holdings patrimoniales](/journal/taxe-holdings-patrimoniales).
 
 Ce que la holding fait de cette trésorerie relève de la même méthode que pour une société d'exploitation : voir [comment placer la trésorerie excédentaire](/journal/placer-tresorerie-entreprise).
 

@@ -27,6 +27,8 @@ liens_internes:
   - /journal/famille-recomposee-succession
   - /journal/qui-herite-succession-couple-sans-enfant
   - /journal/transmettre-petits-enfants
+  - /journal/donation-au-dernier-vivant
+  - /journal/mandat-de-protection-future
 videos:
   - id: dJ9yXONnr5M
     titre: "Comment Éviter 400 000 € de Frais de Succession en Toute Légalité"
@@ -73,7 +75,7 @@ Les règles fiscales de l'assurance-vie au décès sont détaillées dans notre 
 
 La clause bénéficiaire est la mention du contrat qui **désigne les personnes qui recevront le capital au décès de l'assuré**. Ce capital ne fait pas partie de la succession : il est versé directement aux bénéficiaires désignés, quels que soient leurs liens avec l'assuré.
 
-Elle peut figurer dans le contrat, être modifiée par simple avenant adressé à l'assureur, ou être rédigée par testament. Elle reste modifiable à tout moment, sauf si un bénéficiaire l'a acceptée avec votre accord.
+Elle peut figurer dans le contrat, être modifiée par simple avenant adressé à l'assureur, ou être rédigée par testament. Elle reste modifiable à tout moment, sauf si un bénéficiaire l'a acceptée avec votre accord. Elle ne l'est plus, en revanche, sans l'autorisation du juge si vous perdez vos facultés, même avec un [mandat de protection future](/journal/mandat-de-protection-future) : mieux vaut la revoir tant que tout va bien.
 
 ## La clause standard : pourquoi elle ne suffit pas toujours
 
@@ -83,7 +85,7 @@ Cette clause est bien construite sur la forme. Son défaut est de fond : le conj
 
 <!-- Lecteur YouTube à intégrer ici : dJ9yXONnr5M -->
 
-La bonne question est donc : votre conjoint a-t-il besoin de la totalité des capitaux ?
+La bonne question est donc : votre conjoint a-t-il besoin de la totalité des capitaux ? Sa protection peut aussi passer par la succession elle-même, grâce à une [donation au dernier vivant](/journal/donation-au-dernier-vivant).
 
 ## Cinq modèles de clauses, commentés
 

@@ -24,6 +24,8 @@ liens_internes:
   - /journal/cas-pratique-reduire-droits-succession
   - /journal/famille-recomposee-succession
   - /journal/parler-transmission-famille
+  - /journal/donation-au-dernier-vivant
+  - /journal/testament-reserve-hereditaire-quotite-disponible
 videos:
   - id: dJ9yXONnr5M
     titre: "Comment Éviter 400 000 € de Frais de Succession en Toute Légalité"
@@ -71,7 +73,7 @@ Intuitivement, on pense que tout revient à Delphine. Ce n'est pas le cas. Quand
 
 Beaucoup de couples se disent « nous avons acheté notre résidence principale, nous avons de l'épargne, l'autre sera protégé ». Si une partie du patrimoine part aux beaux-parents, le conjoint survivant peut se retrouver en indivision avec eux, sur sa propre maison ou sur les parts d'une société créée à deux.
 
-Là encore, un testament ou une donation entre époux permet de corriger la situation. Sans enfant, la loi vous autorise à **protéger votre conjoint à 100 %**.
+Là encore, un testament ou une [donation entre époux, dite donation au dernier vivant](/journal/donation-au-dernier-vivant), permet de corriger la situation. Sans enfant, la loi vous autorise à **protéger votre conjoint à 100 %**.
 
 Ces deux scénarios, le couple pacsé et le couple marié sans enfant, ouvrent l'entretien de Rémi de Truchis de Varennes et Christophe Faglin [Comment Éviter 400 000 € de Frais de Succession en Toute Légalité](https://www.youtube.com/watch?v=dJ9yXONnr5M), à retrouver sur la chaîne Parlons Long Terme.
 
@@ -89,7 +91,7 @@ Votre liberté dépend de votre situation familiale :
 | Deux enfants | Un tiers |
 | Trois enfants ou plus | Un quart |
 
-La part que vous pouvez attribuer librement s'appelle la **quotité disponible**. Le reste, la réserve héréditaire, revient obligatoirement aux enfants.
+La part que vous pouvez attribuer librement s'appelle la **quotité disponible**. Le reste, la réserve héréditaire, revient obligatoirement aux enfants. Le calcul détaillé, les formes de testament et ce qui se passe quand un legs dépasse cette limite sont expliqués dans notre guide [testament, réserve héréditaire et quotité disponible](/journal/testament-reserve-hereditaire-quotite-disponible).
 
 ## Le coût quand on transmet hors ligne directe
 

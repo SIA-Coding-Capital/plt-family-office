@@ -28,6 +28,7 @@ liens_internes:
   - /journal/holding-patrimoniale-quand-la-creer
   - /journal/preparer-cession-entreprise
   - /journal/sci-familiale-transmission
+  - /journal/groupement-forestier-viticole-transmission
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -71,7 +72,7 @@ Pour un chef d'entreprise, la société est souvent l'essentiel du patrimoine. C
 
 Le pacte Dutreil est un régime fiscal qui **exonère de droits de mutation 75 % de la valeur** des titres d'une société opérationnelle (ou d'une entreprise individuelle) transmis par donation ou par succession, en échange d'engagements de conservation et de direction.
 
-Seul le quart de la valeur est donc taxé. Sur ce quart, les abattements habituels s'appliquent ensuite, notamment les 100 000 € par parent et par enfant, puis le [barème des droits de succession et de donation](/journal/bareme-droits-succession-2026).
+Seul le quart de la valeur est donc taxé. Sur ce quart, les abattements habituels s'appliquent ensuite, notamment les 100 000 € par parent et par enfant, puis le [barème des droits de succession et de donation](/journal/bareme-droits-succession-2026). Le même mécanisme existe pour les forêts et les terres louées par bail à long terme, détaillé dans notre article sur la [transmission des groupements forestiers et viticoles](/journal/groupement-forestier-viticole-transmission).
 
 ## Quelles entreprises sont éligibles ?
 

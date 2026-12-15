@@ -26,6 +26,7 @@ liens_internes:
   - /journal/clause-beneficiaire-assurance-vie-modeles
   - /journal/credit-lombard-dirigeants-non-residents
   - /journal/frais-caches-assurance-vie
+  - /journal/retour-en-france-apres-expatriation
 videos:
   - id: z-pAIMtxv1w
     titre: "Assurance-vie luxembourgeoise : La Faille Légale que 99% des investisseurs oublient"
@@ -113,7 +114,7 @@ Deux nuances : un contrat français ne peut pas être transféré vers un contra
 
 ## Et au retour en France ?
 
-Le contrat redevient soumis à la fiscalité française des résidents, avec son antériorité intacte. Si vous avez souscrit un contrat à l'étranger, y compris luxembourgeois, vous devez le déclarer chaque année avec votre déclaration de revenus : l'oubli expose à une amende de 1 500 € par contrat.
+Le contrat redevient soumis à la fiscalité française des résidents, avec son antériorité intacte. Si vous avez souscrit un contrat à l'étranger, y compris luxembourgeois, vous devez le déclarer chaque année avec votre déclaration de revenus : l'oubli expose à une amende de 1 500 € par contrat. Les autres démarches, du régime des impatriés à l'IFI, sont détaillées dans notre [check-list fiscale pour revenir en France](/journal/retour-en-france-apres-expatriation).
 
 ## Les questions à poser avant de partir
 

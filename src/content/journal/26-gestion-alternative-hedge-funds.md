@@ -26,6 +26,7 @@ liens_internes:
   - /journal/investir-1-million-euros
   - /journal/obligations-grandes-fortunes
   - /journal/verifier-qualite-fonds-quantalys-morningstar
+  - /journal/produits-structures
 videos:
   - id: A1gOvHMmxBk
     titre: "1M€ à 10M€ de patrimoine : l'allocation intelligente pour 2026"
@@ -92,7 +93,7 @@ Elle remplit concrètement deux fonctions :
 
 ## Combien peut-on en attendre ?
 
-Les fonds alternatifs prudents visent généralement **4 à 7 % par an**. C'est moins que les actions sur longue période, et c'est normal : on ne leur demande pas de faire la course en tête mais de rester debout quand le reste tombe.
+Les fonds alternatifs prudents visent généralement **4 à 7 % par an**. C'est moins que les actions sur longue période, et c'est normal : on ne leur demande pas de faire la course en tête mais de rester debout quand le reste tombe. Les [produits structurés](/journal/produits-structures) affichent parfois des coupons comparables, avec une autre logique : un gain plafonné et un risque de perte au-delà d'une barrière.
 
 Un exemple illustre l'intérêt. Un investisseur détient 1 million d'euros, dont 300 000 € en poche prudente, et prélève 80 000 € par an. Si les actions baissent de 20 % et que cette poche reste stable, elle couvre près de quatre ans de dépenses (300 000 ÷ 80 000 = 3,75) sans vendre une seule action à prix bradé. Si cette même poche avait été placée en actions, il aurait dû vendre en pleine baisse.
 

@@ -27,6 +27,8 @@ liens_internes:
   - /journal/pacte-dutreil-transmission-entreprise
   - /journal/placer-tresorerie-entreprise
   - /journal/preparer-cession-entreprise
+  - /journal/taxe-holdings-patrimoniales
+  - /journal/mandat-de-protection-future
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -72,7 +74,7 @@ Avant les avantages, les charges. Une holding, c'est :
 - un formalisme juridique (assemblées, comptes annuels) ;
 - une fiscalité supplémentaire au moment où vous sortez l'argent.
 
-Si vous avez besoin de l'argent pour vivre, la holding peut vous coûter plus cher que la détention en direct.
+Si vous avez besoin de l'argent pour vivre, la holding peut vous coûter plus cher que la détention en direct. Et si elle loge des biens d'usage personnel (logement prêté à la famille, voiture, bateau), elle peut aussi supporter la [taxe annuelle de 20 % sur les holdings patrimoniales](/journal/taxe-holdings-patrimoniales).
 
 ## Ce qu'elle apporte : la liberté du calendrier
 
@@ -92,7 +94,7 @@ Attention : **si vous avez besoin de cet argent**, vous paierez ces 3 % puis la 
 
 ## Cas n°2 : transmettre plus simplement
 
-Donner des parts d'une holding est souvent plus simple que donner les titres d'une société opérationnelle, qu'on pourrait vouloir vendre un jour. La holding devient le réceptacle de la transmission, et les statuts permettent au fondateur de **garder le contrôle** tout en transmettant progressivement le capital, par exemple en [démembrant les titres](/journal/demembrement-propriete-donation-nue-propriete) et en utilisant les [abattements renouvelables tous les 15 ans](/journal/abattement-donation-15-ans).
+Donner des parts d'une holding est souvent plus simple que donner les titres d'une société opérationnelle, qu'on pourrait vouloir vendre un jour. La holding devient le réceptacle de la transmission, et les statuts permettent au fondateur de **garder le contrôle** tout en transmettant progressivement le capital, par exemple en [démembrant les titres](/journal/demembrement-propriete-donation-nue-propriete) et en utilisant les [abattements renouvelables tous les 15 ans](/journal/abattement-donation-15-ans). Garder le contrôle suppose aussi de prévoir le cas où le fondateur ne pourrait plus décider : remplacement du président dans les statuts et [mandat de protection future](/journal/mandat-de-protection-future).
 
 Pour une entreprise familiale qu'un enfant souhaite reprendre, le **[pacte Dutreil](/journal/pacte-dutreil-transmission-entreprise)** permet de transmettre avec un abattement de 75 % sur la valeur des titres, sous conditions d'engagement de conservation et de direction. Son application à une holding obéit à des règles spécifiques : c'est un dossier à étudier au cas par cas.
 

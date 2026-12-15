@@ -28,6 +28,8 @@ liens_internes:
   - /journal/obligations-grandes-fortunes
   - /journal/private-equity-particulier
   - /journal/allocation-patrimoine-grandes-fortunes
+  - /journal/taxe-holdings-patrimoniales
+  - /journal/contrat-de-capitalisation
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -91,7 +93,7 @@ Dans une société soumise à l'impôt sur les sociétés, les revenus et plus-v
 Deux particularités méritent l'attention :
 
 - **Les parts de fonds (OPC)** : l'écart de valeur liquidative peut être imposé chaque année, même sans vente (article 209-0 A du CGI), avec des exceptions notamment pour certains fonds actions.
-- **Les contrats de capitalisation** souscrits par une société : contrairement à un particulier, l'entreprise est imposée chaque année sur un rendement forfaitaire, même sans rachat (article 238 septies E du CGI). Le contrat reste utile pour la diversité de ses supports et sa souplesse, notamment en version luxembourgeoise, mais son avantage fiscal est moindre qu'en nom propre.
+- **Les contrats de capitalisation** souscrits par une société : contrairement à un particulier, l'entreprise est imposée chaque année sur un rendement forfaitaire, même sans rachat (article 238 septies E du CGI). Le contrat reste utile pour la diversité de ses supports et sa souplesse, notamment en version luxembourgeoise, mais son avantage fiscal est moindre qu'en nom propre. Ses atouts pour un particulier, notamment en matière de transmission, sont détaillés dans notre article sur [le contrat de capitalisation](/journal/contrat-de-capitalisation).
 
 Ces règles techniques se vérifient avec l'expert-comptable avant toute souscription.
 
@@ -105,7 +107,7 @@ Oui, de trois façons.
 
 **3. Au statut de la société.** Une société dont l'actif est majoritairement financier peut perdre certains régimes réservés aux sociétés opérationnelles.
 
-> **Attention : le régime a été modifié récemment.** La loi de finances pour 2026 a resserré le pacte Dutreil (engagement individuel de conservation porté de 4 à 6 ans, exclusion de certains actifs non affectés à l'activité) et créé une taxe de 20 % sur certains actifs des holdings patrimoniales (article 235 ter C du CGI). Selon les analyses disponibles, la trésorerie et les placements financiers, visés dans le projet initial, ne figurent pas dans l'assiette finale, qui porte sur des biens dits somptuaires. Ces textes sont récents et leur doctrine d'application n'est pas stabilisée : faites vérifier votre situation.
+> **Attention : le régime a été modifié récemment.** La loi de finances pour 2026 a resserré le pacte Dutreil (engagement individuel de conservation porté de 4 à 6 ans, exclusion de certains actifs non affectés à l'activité) et créé une [taxe de 20 % sur certains actifs des holdings patrimoniales](/journal/taxe-holdings-patrimoniales) (article 235 ter C du CGI). Selon les analyses disponibles, la trésorerie et les placements financiers, visés dans le projet initial, ne figurent pas dans l'assiette finale, qui porte sur des biens dits somptuaires. Ces textes sont récents et leur doctrine d'application n'est pas stabilisée : faites vérifier votre situation.
 
 ## Placer dans la société, dans une holding ou se verser l'argent ?
 

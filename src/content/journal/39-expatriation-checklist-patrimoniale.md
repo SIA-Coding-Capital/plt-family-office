@@ -29,6 +29,7 @@ liens_internes:
   - /journal/diversification-devises-risque-change
   - /journal/audit-patrimonial
   - /journal/multi-family-office-definition
+  - /journal/retour-en-france-apres-expatriation
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -130,7 +131,7 @@ La Suisse appelle une vigilance particulière : en l'absence de convention en ma
 
 ## Se faire accompagner, des deux côtés de la frontière
 
-Une expatriation touche à la fiscalité, au droit de la famille, à la banque et à l'investissement, dans deux pays à la fois. Un [multi family office](/journal/multi-family-office-definition) coordonne ces intervenants et accompagne précisément ce type de projet, en lien avec un avocat fiscaliste dans le pays d'arrivée.
+Une expatriation touche à la fiscalité, au droit de la famille, à la banque et à l'investissement, dans deux pays à la fois. Un [multi family office](/journal/multi-family-office-definition) coordonne ces intervenants et accompagne précisément ce type de projet, en lien avec un avocat fiscaliste dans le pays d'arrivée. Le jour où vous envisagez de rentrer, la démarche inverse a sa propre [check-list fiscale du retour en France](/journal/retour-en-france-apres-expatriation).
 
 ## En résumé
 

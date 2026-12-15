@@ -34,6 +34,7 @@ liens_internes:
   - /journal/private-equity-particulier
   - /journal/small-caps-investissement
   - /journal/verifier-qualite-fonds-quantalys-morningstar
+  - /journal/groupement-forestier-viticole-transmission
 videos:
   - id: A1gOvHMmxBk
     titre: "1M€ à 10M€ de patrimoine : l'allocation intelligente pour 2026"
@@ -98,7 +99,7 @@ Trois enseignements sautent aux yeux.
 
 **La [gestion alternative](/journal/gestion-alternative-hedge-funds) est quasiment absente chez les particuliers.** Ces fonds visent une performance stable, typiquement 4 à 7 % par an, quel que soit le contexte de marché. Pour en juger un, regardez ce qu'il a fait en 2022 : les obligations perdaient 10 %, les actions 15 à 20 %, le [bitcoin](/journal/cryptomonnaies-patrimoine) 60 %. Certains fonds alternatifs ont fini l'année entre +3 % et +7 %.
 
-Enfin, plus un patrimoine est important, plus la part de l'immobilier tend à baisser. Même déléguée, sa gestion reste plus lourde que celle des autres classes d'actifs.
+Enfin, plus un patrimoine est important, plus la part de l'immobilier tend à baisser. Même déléguée, sa gestion reste plus lourde que celle des autres classes d'actifs. Certaines familles conservent en revanche des actifs réels pensés pour la transmission, comme les [groupements forestiers ou viticoles](/journal/groupement-forestier-viticole-transmission), peu rentables mais exonérés de droits à 75 %.
 
 Pour voir comment ces grandes masses se traduisent dans un portefeuille de 1 à 10 M€, y compris l'allocation personnelle de Christophe Faglin, Rémi de Truchis de Varennes et lui ont consacré un entretien complet sur la chaîne Parlons Long Terme : [1M€ à 10M€ de patrimoine : l'allocation intelligente pour 2026](https://www.youtube.com/watch?v=A1gOvHMmxBk).
 

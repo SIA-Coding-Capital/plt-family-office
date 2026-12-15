@@ -27,6 +27,7 @@ liens_internes:
   - /journal/assurance-vie-luxembourgeoise
   - /journal/frais-caches-assurance-vie
   - /journal/placer-tresorerie-entreprise
+  - /journal/produits-structures
 videos:
   - id: A1gOvHMmxBk
     titre: "1M€ à 10M€ de patrimoine : l'allocation intelligente pour 2026"
@@ -123,6 +124,8 @@ Un particulier dispose de quatre portes d'entrée :
 - **les fonds obligataires ouverts**, gérés activement sur la durée et le crédit ;
 - **les fonds datés**, adaptés à un horizon précis ;
 - **les ETF obligataires**, peu chargés en frais et utiles pour les emprunts d'État.
+
+Les [produits structurés](/journal/produits-structures), parfois proposés à leur place, sont eux aussi des titres de créance émis par une banque, mais leur remboursement dépend d'une formule liée aux marchés actions : ils ne jouent pas le même rôle.
 
 Le choix de l'enveloppe compte autant que celui des supports. Un contrat d'[assurance-vie luxembourgeois](/journal/assurance-vie-luxembourgeoise) permet de loger des obligations en direct et des parts institutionnelles moins chargées. Car le rendement obligataire est modeste : 1,5 point de frais peut en absorber près de la moitié. Avant d'investir, vérifiez ce que vous payez réellement avec notre article sur [les frais cachés de l'assurance-vie](/journal/frais-caches-assurance-vie).
 

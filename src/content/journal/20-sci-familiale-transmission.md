@@ -27,6 +27,8 @@ liens_internes:
   - /journal/donation-partage-ou-donation-simple
   - /journal/donation-temporaire-usufruit
   - /journal/holding-patrimoniale-quand-la-creer
+  - /journal/ifi-calcul-bareme-reduire
+  - /journal/mandat-de-protection-future
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -78,7 +80,7 @@ Il faut au moins deux associés. La société est propriétaire des biens ; les 
 
 **Éviter l'indivision.** Au décès, des héritiers propriétaires en direct sont en indivision, et chacun peut en demander la sortie à tout moment. Dans une SCI, les règles de décision sont fixées par les statuts et le bien n'est pas bloqué par un désaccord.
 
-**Garder le contrôle.** Les parents peuvent donner la majorité, voire la totalité des parts en nue-propriété, tout en restant gérants. Christophe Faglin, cofondateur de PLT Family Office et ancien banquier privé, insiste sur ce travail des statuts.
+**Garder le contrôle.** Les parents peuvent donner la majorité, voire la totalité des parts en nue-propriété, tout en restant gérants. Christophe Faglin, cofondateur de PLT Family Office et ancien banquier privé, insiste sur ce travail des statuts. Prévoyez aussi qui prendra le relais si le gérant ne peut plus décider : les statuts et un [mandat de protection future](/journal/mandat-de-protection-future) se complètent.
 
 **Transmettre une valeur nette.** Les parts valent ce que la SCI possède moins ce qu'elle doit. Cet effet est chiffré dans notre article sur le [démembrement de propriété](/journal/demembrement-propriete-donation-nue-propriete) et dans notre [cas pratique](/journal/cas-pratique-reduire-droits-succession). Une décote supplémentaire pour défaut de liquidité des parts peut parfois être retenue, à condition d'être justifiée.
 
@@ -133,7 +135,7 @@ Pour une SCI de transmission, qui loue nu et conserve ses biens sur plusieurs d�
 1. **Des frais récurrents.** Comptabilité, assemblée annuelle, déclaration de résultats : une SCI n'a de sens que si l'enjeu les justifie.
 2. **Pas de location meublée.** Une activité meublée habituelle relève des bénéfices commerciaux et peut faire basculer la SCI à l'IS.
 3. **L'équité entre enfants.** Donner des parts à des dates différentes crée des écarts de valeur : une [donation-partage](/journal/donation-partage-ou-donation-simple) permet de les figer.
-4. **L'IFI.** Les parts restent taxables à hauteur de la valeur des immeubles détenus, déduction faite des dettes admises.
+4. **L'IFI.** Les parts restent taxables à hauteur de la valeur des immeubles détenus, déduction faite des [dettes admises au calcul de l'IFI](/journal/ifi-calcul-bareme-reduire).
 
 Une SCI familiale se combine bien avec d'autres outils : démembrement des parts, ou [donation temporaire de l'usufruit de parts](/journal/donation-temporaire-usufruit) à un enfant. La valeur transmise reste ensuite taxée au [barème des droits de donation](/journal/bareme-droits-succession-2026), après abattements.
 

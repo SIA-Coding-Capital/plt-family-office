@@ -27,6 +27,8 @@ liens_internes:
   - /journal/bareme-droits-succession-2026
   - /journal/donation-avant-cession
   - /journal/holding-patrimoniale-quand-la-creer
+  - /journal/testament-reserve-hereditaire-quotite-disponible
+  - /journal/retour-en-france-apres-expatriation
 videos:
   - id: V8qZaCLBKX0
     titre: "Héritage en France : comment éviter que les droits de succession détruisent votre patrimoine"
@@ -110,8 +112,8 @@ Ce montant n'est pas forcément payé :
 
 - **L'immobilier français** reste soumis à l'IFI s'il dépasse 1,3 M€, aux droits de succession français et à l'impôt sur les revenus fonciers en France.
 - **L'assurance-vie** : le prélèvement de 20 % puis 31,25 % au-delà de 152 500 € reste dû si le bénéficiaire est résident français depuis au moins 6 des 10 dernières années. Le sujet est détaillé dans notre article [assurance-vie et expatriation](/journal/assurance-vie-expatriation).
-- **Le droit applicable à la succession** : au sein de l'Union européenne, c'est en principe la loi du pays de résidence habituelle qui s'applique, sauf choix de votre loi nationale par testament. Hors d'Europe, les règles locales peuvent surprendre.
-- **Un retour en France** : il fait renaître l'imposition de vos biens mondiaux, et l'IFI s'applique de nouveau sur votre immobilier, avec une exonération temporaire limitée aux biens situés hors de France.
+- **Le droit applicable à la succession** : au sein de l'Union européenne, c'est en principe la loi du pays de résidence habituelle qui s'applique, sauf choix de votre loi nationale par testament. Hors d'Europe, les règles locales peuvent surprendre. Si la loi applicable ignore la réserve des enfants, ceux-ci disposent d'un prélèvement compensatoire sur les biens situés en France (voir [testament, réserve héréditaire et quotité disponible](/journal/testament-reserve-hereditaire-quotite-disponible)).
+- **Un retour en France** : il fait renaître l'imposition de vos biens mondiaux, et l'IFI s'applique de nouveau sur votre immobilier, avec une exonération temporaire limitée aux biens situés hors de France. Les points à vérifier sont réunis dans notre [check-list fiscale du retour en France](/journal/retour-en-france-apres-expatriation).
 
 ## Ce que l'on peut faire en restant
 
