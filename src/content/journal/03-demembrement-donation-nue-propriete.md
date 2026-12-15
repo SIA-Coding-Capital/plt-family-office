@@ -186,6 +186,12 @@ C'est possible mais rarement conseillé : en cas de vente, sans accord des enfan
 - Article 1133 du Code général des impôts (réunion de l'usufruit à la nue-propriété)
 - Article 779 du Code général des impôts (abattement de 100 000 €)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [La règle des 15 ans et les abattements de donation](/journal/abattement-donation-15-ans) : tous les montants que l'on peut donner sans droits

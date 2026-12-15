@@ -137,6 +137,12 @@ Oui, par exemple rendre les fonds indisponibles avant un certain âge ou les ré
 - Article 860 du Code civil (évaluation du rapport)
 - Articles 1075 et 1078 du Code civil (donation-partage)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [La règle des 15 ans et les abattements de donation](/journal/abattement-donation-15-ans) : tous les montants que l'on peut donner sans droits

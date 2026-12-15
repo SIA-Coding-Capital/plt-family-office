@@ -127,6 +127,12 @@ Il n'y a pas de règle unique. Expliquer ses choix évite les malentendus, et de
 
 - Articles 912 et suivants du Code civil (réserve héréditaire)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Qui hérite si rien n'est prévu ?](/journal/qui-herite-succession-couple-sans-enfant) : Pacs, mariage sans enfant et quotité disponible

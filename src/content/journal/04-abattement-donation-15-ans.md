@@ -173,6 +173,12 @@ En ligne directe, un barème progressif de 5 % à 45 % s'applique ; la tranche �
 - Article 784 du Code général des impôts (rappel fiscal de 15 ans)
 - Article 777 du Code général des impôts (barème)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Démembrement de propriété : transmettre avec une décote légale](/journal/demembrement-propriete-donation-nue-propriete) : transmettre un bien avec une décote de 10 à 90 %

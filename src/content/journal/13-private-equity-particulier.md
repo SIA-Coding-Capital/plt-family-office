@@ -143,6 +143,12 @@ Elle dépend de l'horizon et des besoins de liquidité. Chez les grandes fortune
 - UBS, *Global Family Office Report*
 - France Invest, études annuelles de performance du capital-investissement
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Comment investissent les grandes fortunes](/journal/allocation-patrimoine-grandes-fortunes) : la répartition type d'un patrimoine fortuné

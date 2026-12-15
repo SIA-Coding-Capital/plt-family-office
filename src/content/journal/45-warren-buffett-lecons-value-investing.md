@@ -162,6 +162,12 @@ Le principe, payer un prix inférieur à la valeur d'une entreprise, ne dépend 
 - Benjamin Graham, *L'Investisseur intelligent* (1949) et, avec David Dodd, *Security Analysis* (1934)
 - BFM Bourse, [« Les jeunes boudent-ils Warren Buffett ? »](https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-jeunes-boudent-ils-warren-buffett-02-12_EN-202612020644.html), 2 décembre 2026
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Small caps : pourquoi les petites valeurs méritent une place](/journal/small-caps-investissement) : le terrain de chasse naturel de l'investisseur value

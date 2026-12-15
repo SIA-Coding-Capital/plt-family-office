@@ -168,6 +168,12 @@ L'exonération est remise en cause : les droits économisés deviennent exigible
 - Loi n° 2026-103 du 19 février 2026 de finances pour 2026
 - BOFiP, BOI-ENR-DMTG-10-20-40 (régime des transmissions d'entreprises)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Donation avant cession : purger la plus-value](/journal/donation-avant-cession) : l'outil à privilégier si l'entreprise doit être vendue

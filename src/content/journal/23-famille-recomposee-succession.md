@@ -182,6 +182,12 @@ Parce que les capitaux reçus par le conjoint survivant lui appartiennent : à s
 - Article 796-0 bis du Code général des impôts (exonération du conjoint et du partenaire de Pacs)
 - Article 990 I du Code général des impôts (assurance-vie, 152 500 € par bénéficiaire)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Rédiger sa clause bénéficiaire d'assurance-vie](/journal/clause-beneficiaire-assurance-vie-modeles) : modèles de clauses démembrées et erreurs à éviter

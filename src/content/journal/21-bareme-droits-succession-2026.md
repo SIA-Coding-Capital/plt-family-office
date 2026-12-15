@@ -219,6 +219,12 @@ Oui pour les taux, sauf entre époux ou partenaires de Pacs : exonérés en succ
 - Articles 990 I et 757 B du Code général des impôts (assurance-vie)
 - Service-public.gouv.fr, fiches F14198 (droits de succession) et F14203 (droits de donation)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [La règle des 15 ans et les abattements de donation](/journal/abattement-donation-15-ans) : comment réutiliser les abattements au fil du temps

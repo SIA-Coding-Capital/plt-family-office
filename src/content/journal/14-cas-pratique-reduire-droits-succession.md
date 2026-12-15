@@ -151,6 +151,12 @@ Si la SCI est financée à crédit, ses parts valent ce qu'elle possède moins c
 - Articles 777 et 779 du Code général des impôts (barème et abattement)
 - Article 990 I du Code général des impôts (assurance-vie)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Démembrement de propriété : transmettre avec une décote légale](/journal/demembrement-propriete-donation-nue-propriete) : transmettre un bien avec une décote de 10 à 90 %

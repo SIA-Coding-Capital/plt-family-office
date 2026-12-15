@@ -159,6 +159,12 @@ Parce que le Luxembourg n'applique aucune fiscalité propre aux contrats de non-
 - Article L. 136-7 du Code de la sécurité sociale (prélèvements sociaux sur les produits de placement)
 - Articles 1649 AA et 1736 du Code général des impôts (déclaration des contrats étrangers, amende de 1 500 €)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Assurance-vie luxembourgeoise : avantages, frais et pièges](/journal/assurance-vie-luxembourgeoise) : neutralité fiscale, devises et vrais frais

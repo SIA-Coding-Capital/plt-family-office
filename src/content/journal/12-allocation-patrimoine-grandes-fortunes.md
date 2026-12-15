@@ -194,6 +194,12 @@ Pour un investisseur convaincu, 3 à 5 % au maximum, investis progressivement. E
 - S&P Dow Jones Indices, *SPIVA Scorecard*
 - Quantalys et Morningstar, notation des fonds
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Private equity pour particuliers](/journal/private-equity-particulier) : la classe d'actifs la plus rentable des vingt dernières années

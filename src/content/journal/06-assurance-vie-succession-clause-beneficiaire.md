@@ -162,6 +162,12 @@ Non. Le conjoint et le partenaire de Pacs sont exonérés de droits de successio
 - Article 757 B du Code général des impôts (versements après 70 ans)
 - Article 796-0 bis du Code général des impôts (exonération du conjoint et du partenaire de Pacs)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Compte-titres, PEA, assurance-vie : que se passe-t-il au décès ?](/journal/compte-titres-pea-succession) : l'avantage méconnu du compte-titres au décès

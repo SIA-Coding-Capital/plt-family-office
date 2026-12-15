@@ -185,6 +185,12 @@ Nommément, avec son nom, ses prénoms, sa date et son lieu de naissance. Le con
 - Article 669 du Code général des impôts (barème de l'usufruit)
 - BOFiP, BOI-TCAS-AUT-60 (prélèvement de l'article 990 I)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Assurance-vie et succession : 152 500 € par bénéficiaire](/journal/assurance-vie-succession-clause-beneficiaire) : toutes les règles fiscales, avant et après 70 ans

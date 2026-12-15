@@ -169,6 +169,12 @@ Oui. Depuis 2007, les enfants d'un héritier qui renonce viennent à la successi
 - Articles 384 et 900-1 du Code civil (administration des biens donnés à un mineur, clause d'inaliénabilité)
 - Article 990 I du Code général des impôts (assurance-vie)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [La règle des 15 ans et les abattements de donation](/journal/abattement-donation-15-ans) : tous les abattements, enfants et petits-enfants

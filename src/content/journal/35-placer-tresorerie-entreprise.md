@@ -164,6 +164,12 @@ La verser déclenche immédiatement 31,4 % de fiscalité sur un dividende. La pl
 - Article 787 B du Code général des impôts (pacte Dutreil, actifs non professionnels)
 - Article 235 ter C du Code général des impôts (taxe sur les holdings patrimoniales, loi n° 2026-103 du 19 février 2026)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Céder son entreprise : la préparation patrimoniale](/journal/preparer-cession-entreprise) : le calendrier des trois années avant la vente

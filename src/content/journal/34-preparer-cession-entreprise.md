@@ -160,6 +160,12 @@ Oui, sur les titres donnés : le donataire les reçoit à leur valeur au jour de
 - Article 787 B du Code général des impôts (pacte Dutreil)
 - Article L. 64 du Livre des procédures fiscales (abus de droit)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Donation avant cession](/journal/donation-avant-cession) : purger la plus-value en transmettant avant de vendre

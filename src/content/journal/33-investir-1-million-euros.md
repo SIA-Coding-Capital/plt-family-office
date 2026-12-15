@@ -178,6 +178,12 @@ Non. L'impôt sur la fortune immobilière ne concerne que l'immobilier, détenu 
 - Fonds de garantie des dépôts et de résolution (garantie de 100 000 € par déposant et par établissement)
 - Vanguard, *Dollar-cost averaging just means taking risk later* (2012)
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Comment investissent les grandes fortunes](/journal/allocation-patrimoine-grandes-fortunes) : la répartition type entre classes d'actifs

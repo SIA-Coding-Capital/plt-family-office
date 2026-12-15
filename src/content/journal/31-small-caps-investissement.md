@@ -159,6 +159,12 @@ Elles ne sont pas éligibles au PEA. On les détient sur un compte-titres, où c
 - Rolf W. Banz, « The relationship between return and market value of common stocks », *Journal of Financial Economics*, 1981
 - Eugene F. Fama et Kenneth R. French, « The Cross-Section of Expected Stock Returns », *Journal of Finance*, 1992
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [ETF ou gestion active : quand chaque approche a du sens](/journal/etf-ou-gestion-active) : pourquoi la sélection paie davantage sur les petites valeurs

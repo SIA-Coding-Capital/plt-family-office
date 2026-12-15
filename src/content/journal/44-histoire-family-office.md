@@ -163,6 +163,12 @@ Non. Le terme ne correspond à aucun statut juridique en France. Une structure q
 - U.S. Securities and Exchange Commission, *Family Offices*, Release IA-3220, 22 juin 2011
 - UBS et Campden Wealth, *Global Family Office Report 2014*
 
+## À voir aussi
+
+[Le piège des élections 2027 : où placer un patrimoine important ?](https://www.youtube.com/watch?v=OasjULii_1A), une vidéo de la chaîne Parlons Long Terme.
+
+<!-- Lecteur YouTube à intégrer ici : OasjULii_1A -->
+
 ## À lire aussi
 
 - [Multi family office : définition et seuil de patrimoine](/journal/multi-family-office-definition) : le principe de mutualisation et le coût d'un single family office
